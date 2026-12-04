@@ -44,9 +44,26 @@ export function Gate({ children, needThesis = false, onboarding = false }: { chi
 
 /* ---------- Header ---------- */
 
-export function Logo({ size = 28, href = "/beranda", className }: { size?: number; href?: string | null; className?: string }) {
+/** Simbol panel penguji: tiga penguji di balik meja, penguji tengah sedang bertanya. */
+export function LogoMark({ size = 28, dark = false, className }: { size?: number; dark?: boolean; className?: string }) {
+  const accent = dark ? "var(--color-red-soft)" : "var(--color-red-pen)";
+  return (
+    <svg viewBox="8 26 84 52" width={size * (84 / 52)} height={size} aria-hidden className={className}>
+      <circle cx="25" cy="44" r="8.5" fill="currentColor" />
+      <path d="M12 70V68A13 13 0 0 1 38 68V70Z" fill="currentColor" />
+      <circle cx="75" cy="44" r="8.5" fill="currentColor" />
+      <path d="M62 70V68A13 13 0 0 1 88 68V70Z" fill="currentColor" />
+      <circle cx="50" cy="38" r="8.5" fill={accent} />
+      <path d="M37 70V62A13 13 0 0 1 63 62V70Z" fill={accent} />
+      <path d="M11.5 74H88.5" stroke="currentColor" strokeWidth="7" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function Logo({ size = 28, href = "/beranda", dark = false, className }: { size?: number; href?: string | null; dark?: boolean; className?: string }) {
   const el = (
-    <span className={cx("serif", className)} style={{ fontSize: size }}>
+    <span className={cx("serif inline-flex items-center", className)} style={{ fontSize: size, gap: size * 0.32 }}>
+      <LogoMark size={size * 0.78} dark={dark} className="shrink-0 -translate-y-[0.04em]" />
       {APP_NAME}
     </span>
   );

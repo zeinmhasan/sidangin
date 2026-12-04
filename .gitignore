@@ -4,3 +4,21 @@ out
 .env*.local
 *.tsbuildinfo
 next-env.d.ts
+
+# Video: media besar & hasil generate (bisa diunduh/dibuat ulang, lihat SUMBER.md & video/studio/README.md)
+video/sidangin-video.mp4
+video/aset/footage/*.mp4
+video/aset/musik/*.mp3
+video/aset/contoh-suara/
+video/aset/foto/
+video/studio/public/*
+!video/studio/public/narasi/
+video/studio/scripts/cek-timeline.mjs
+video/studio/scripts/stills.mjs
+
+# Opsi logo yang tidak dipilih (yang dipakai: 4-panel)
+logo-opsi/1-coretan/
+logo-opsi/2-selaan/
+logo-opsi/3-gelembung/
+logo-opsi/5-gelombang/
+logo-opsi/pratinjau-semua.png

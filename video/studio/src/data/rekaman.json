@@ -1,0 +1,126 @@
+{
+ "landing": {
+  "marks": {
+   "mulai": 1.371,
+   "akhir": 13.82
+  },
+  "audio": []
+ },
+ "daftar": {
+  "marks": {
+   "mulai": 1.168,
+   "onboarding": 6.502,
+   "onboarding2": 10.376,
+   "privasi": 12.855,
+   "beranda": 16.052,
+   "akhir": 18.797
+  },
+  "audio": []
+ },
+ "unggah": {
+  "marks": {
+   "mulai": 2.073,
+   "proses": 3.367,
+   "selesai": 23.467,
+   "akhir": 25.969
+  },
+  "audio": []
+ },
+ "peta": {
+  "marks": {
+   "mulai": 0.718,
+   "klik-rawan": 9.015,
+   "klik-hlm": 18.688,
+   "pdf": 20.378,
+   "akhir": 26.385
+  },
+  "audio": []
+ },
+ "atur": {
+  "marks": {
+   "mulai": 2.582,
+   "akhir": 12.532
+  },
+  "audio": []
+ },
+ "sidang": {
+  "marks": {
+   "tanya": 6.175,
+   "jawab": 10.067,
+   "eee2": 11.936,
+   "dipotong": 16.251,
+   "akhir": 23.174
+  },
+  "audio": [
+   {
+    "kind": "play",
+    "src": "audio/pembuka.mp3",
+    "t": 3.431
+   },
+   {
+    "kind": "pause",
+    "src": "audio/pembuka.mp3",
+    "t": 3.715
+   },
+   {
+    "kind": "play",
+    "src": "audio/transisi.mp3",
+    "t": 5.528
+   },
+   {
+    "kind": "pause",
+    "src": "audio/transisi.mp3",
+    "t": 5.556
+   },
+   {
+    "kind": "play",
+    "src": "audio/q-sampel.mp3",
+    "t": 5.557
+   },
+   {
+    "kind": "play",
+    "src": "audio/sela-sampel.mp3",
+    "t": 16.536
+   }
+  ]
+ },
+ "rapor": {
+  "marks": {
+   "mulai": 0.912,
+   "akhir": 24.626
+  },
+  "audio": []
+ },
+ "latihan": {
+  "marks": {
+   "mulai": 0.924,
+   "rapor": 35.732,
+   "akhir": 43.735
+  },
+  "audio": [
+   {
+    "kind": "play",
+    "src": "audio/f-rumus.mp3",
+    "t": 1.535
+   },
+   {
+    "kind": "play",
+    "src": "audio/f-akui.mp3",
+    "t": 20.093
+   },
+   {
+    "kind": "play",
+    "src": "audio/fokus-tutup.mp3",
+    "t": 30.336
+   }
+  ]
+ },
+ "riwayat": {
+  "marks": {
+   "mulai": 0.707,
+   "siap": 7.093,
+   "akhir": 13.095
+  },
+  "audio": []
+ }
+}

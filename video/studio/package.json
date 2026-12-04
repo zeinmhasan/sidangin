@@ -1,0 +1,29 @@
+{
+  "name": "sidangin-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "narasi": "node --env-file=../../.env.local scripts/narasi.mjs",
+    "rekam": "node scripts/rekam.mjs",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Sidangin out/sidangin-video.mp4",
+    "siapkan": "node scripts/siapkan.mjs",
+    "srt": "node --experimental-strip-types --no-warnings scripts/srt.mjs"
+  },
+  "dependencies": {
+    "@fontsource/geist-mono": "^5.3.0",
+    "@fontsource/geist-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/fonts": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,1 +1,102 @@
-{}
+{
+  "pembuka": {
+    "file": "pembuka.mp3",
+    "hash": "c1ded83ccdcc"
+  },
+  "sela-pembuka": {
+    "file": "sela-pembuka.mp3",
+    "hash": "fbd20f73c261"
+  },
+  "transisi": {
+    "file": "transisi.mp3",
+    "hash": "52cb66c43a5e"
+  },
+  "q-sampel": {
+    "file": "q-sampel.mp3",
+    "hash": "3bee56de3c58"
+  },
+  "sela-sampel": {
+    "file": "sela-sampel.mp3",
+    "hash": "08256a173cce"
+  },
+  "q-teknik": {
+    "file": "q-teknik.mp3",
+    "hash": "ae27a4537bfa"
+  },
+  "sela-teknik": {
+    "file": "sela-teknik.mp3",
+    "hash": "931a158656b6"
+  },
+  "q-servqual": {
+    "file": "q-servqual.mp3",
+    "hash": "9b08a5c990dd"
+  },
+  "sela-servqual": {
+    "file": "sela-servqual.mp3",
+    "hash": "8f8c622923bf"
+  },
+  "q-layanan": {
+    "file": "q-layanan.mp3",
+    "hash": "edcd7634fd6e"
+  },
+  "sela-layanan": {
+    "file": "sela-layanan.mp3",
+    "hash": "13abab3ef8a6"
+  },
+  "q-loyalitas": {
+    "file": "q-loyalitas.mp3",
+    "hash": "a747547c957d"
+  },
+  "sela-loyalitas": {
+    "file": "sela-loyalitas.mp3",
+    "hash": "0683852ce323"
+  },
+  "q-kontribusi": {
+    "file": "q-kontribusi.mp3",
+    "hash": "5fd942e2eb23"
+  },
+  "sela-kontribusi": {
+    "file": "sela-kontribusi.mp3",
+    "hash": "75886ffeb402"
+  },
+  "penutup": {
+    "file": "penutup.mp3",
+    "hash": "aba8309422fa"
+  },
+  "penutup-waktu": {
+    "file": "penutup-waktu.mp3",
+    "hash": "57885cc1612d"
+  },
+  "ulang-ketua": {
+    "file": "ulang-ketua.mp3",
+    "hash": "31258b8cdb9f"
+  },
+  "ulang-metodologi": {
+    "file": "ulang-metodologi.mp3",
+    "hash": "a0446b3ed55c"
+  },
+  "ulang-substansi": {
+    "file": "ulang-substansi.mp3",
+    "hash": "2b93597c7eb9"
+  },
+  "f-rumus": {
+    "file": "f-rumus.mp3",
+    "hash": "216ba5b29c36"
+  },
+  "sela-f-rumus": {
+    "file": "sela-f-rumus.mp3",
+    "hash": "d28a899d7e2a"
+  },
+  "f-akui": {
+    "file": "f-akui.mp3",
+    "hash": "ee1e697fb695"
+  },
+  "sela-f-akui": {
+    "file": "sela-f-akui.mp3",
+    "hash": "6e033e7377bf"
+  },
+  "fokus-tutup": {
+    "file": "fokus-tutup.mp3",
+    "hash": "9d1f6706fb80"
+  }
+}

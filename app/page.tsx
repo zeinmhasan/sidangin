@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FileUp, Lock, Map, Mic, Play } from "lucide-react";
 import { ExaminerAvatar } from "@/components/ExaminerAvatar";
-import { APP_NAME } from "@/lib/config";
+import { Logo } from "@/components/ui";
 
 const btn = "inline-flex min-h-11 items-center gap-2.5 rounded-[4px] px-6 py-3.5 text-base font-medium no-underline";
 
@@ -11,7 +11,7 @@ export default function Landing() {
       <section className="relative overflow-hidden">
         <div aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 62%, #2E3139 0%, #22252C 20%, #16181D 48%)" }} />
         <header className="relative flex flex-wrap items-center gap-7 px-6 py-6 sm:px-12">
-          <span className="serif text-[30px]">{APP_NAME}</span>
+          <Logo size={30} href={null} dark />
           <nav className="flex flex-1 gap-6 text-sm text-fog">
             <a href="#cara" className="no-underline hover:text-paper">Cara kerja</a>
             <a href="#privasi" className="no-underline hover:text-paper">Privasi</a>
@@ -124,7 +124,7 @@ export default function Landing() {
         <Link href="/daftar" className={`${btn} relative mt-8 bg-red-pen text-paper hover:brightness-110`}>Masuk ke ruang sidang</Link>
       </section>
       <footer className="flex flex-wrap justify-between gap-3 border-t border-slate px-6 py-6 text-[13px] text-ash sm:px-12">
-        <span className="serif text-xl text-paper">{APP_NAME}</span>
+        <Logo size={20} href={null} dark className="text-paper" />
         <span>Penilaian AI untuk latihan, bukan prediksi nilai sidang asli.</span>
       </footer>
     </div>

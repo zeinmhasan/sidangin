@@ -95,7 +95,7 @@ function Room({ session }: { session: Session }) {
       {e.cut && <div key={e.flash} aria-hidden className="cut-flash pointer-events-none absolute inset-0" />}
 
       <header className="relative flex items-center gap-3.5 px-6 py-5 sm:px-10">
-        <Logo size={24} href={null} />
+        <Logo size={24} href={null} dark />
         <Pill tone={session.level === "killer" ? "red-line" : "dark"}>{LEVELS[session.level].upper}</Pill>
         {!voice && (
           <Pill tone="dark">

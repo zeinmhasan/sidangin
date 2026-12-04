@@ -4,8 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { ExaminerAvatar } from "@/components/ExaminerAvatar";
-import { btn } from "@/components/ui";
-import { APP_NAME } from "@/lib/config";
+import { btn, Logo } from "@/components/ui";
 import { useDB } from "@/lib/store";
 import { cx } from "@/lib/utils";
 
@@ -48,8 +47,8 @@ export function AuthScreen({ tab }: { tab: "masuk" | "daftar" }) {
     <div className="flex min-h-screen flex-wrap bg-paper text-ink">
       <section className="relative flex min-h-[560px] flex-[1_1_520px] flex-col justify-between overflow-hidden bg-ink px-12 py-10 text-paper">
         <div aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 58%, #2E3139 0%, #16181D 50%)" }} />
-        <Link href="/" className="serif relative text-[30px] text-paper no-underline">
-          {APP_NAME}
+        <Link href="/" className="relative self-start text-paper no-underline">
+          <Logo size={30} href={null} dark />
         </Link>
         <div className="relative text-center">
           <p key={tab} className="serif fade-in mx-auto max-w-[460px] text-[44px] leading-[1.15]">

@@ -1,0 +1,2718 @@
+{
+ "h1": {
+  "hash": "1c71cb658401",
+  "teks": "Sidang skripsi cuma sekitar tiga puluh menit, tapi menentukan hasil kuliah bertahun-tahun.",
+  "durasi": 5.48,
+  "kata": [
+   {
+    "w": "Sidang",
+    "s": 0,
+    "e": 0.348
+   },
+   {
+    "w": "skripsi",
+    "s": 0.383,
+    "e": 0.755
+   },
+   {
+    "w": "cuma",
+    "s": 0.824,
+    "e": 1.01
+   },
+   {
+    "w": "sekitar",
+    "s": 1.057,
+    "e": 1.37
+   },
+   {
+    "w": "tiga",
+    "s": 1.44,
+    "e": 1.707
+   },
+   {
+    "w": "puluh",
+    "s": 1.753,
+    "e": 2.009
+   },
+   {
+    "w": "menit,",
+    "s": 2.043,
+    "e": 2.496
+   },
+   {
+    "w": "tapi",
+    "s": 2.705,
+    "e": 2.937
+   },
+   {
+    "w": "menentukan",
+    "s": 2.984,
+    "e": 3.448
+   },
+   {
+    "w": "hasil",
+    "s": 3.506,
+    "e": 3.75
+   },
+   {
+    "w": "kuliah",
+    "s": 3.808,
+    "e": 4.098
+   },
+   {
+    "w": "bertahun-tahun.",
+    "s": 4.133,
+    "e": 5.48
+   }
+  ]
+ },
+ "h2": {
+  "hash": "196d2ac85bd1",
+  "teks": "Dan momen yang paling bikin panik adalah saat dosen memotong di tengah jawaban.",
+  "durasi": 4.69,
+  "kata": [
+   {
+    "w": "Dan",
+    "s": 0,
+    "e": 0.197
+   },
+   {
+    "w": "momen",
+    "s": 0.244,
+    "e": 0.499
+   },
+   {
+    "w": "yang",
+    "s": 0.569,
+    "e": 0.685
+   },
+   {
+    "w": "paling",
+    "s": 0.72,
+    "e": 0.964
+   },
+   {
+    "w": "bikin",
+    "s": 0.998,
+    "e": 1.231
+   },
+   {
+    "w": "panik",
+    "s": 1.289,
+    "e": 1.567
+   },
+   {
+    "w": "adalah",
+    "s": 1.625,
+    "e": 1.939
+   },
+   {
+    "w": "saat",
+    "s": 1.974,
+    "e": 2.194
+   },
+   {
+    "w": "dosen",
+    "s": 2.241,
+    "e": 2.554
+   },
+   {
+    "w": "memotong",
+    "s": 2.601,
+    "e": 3.065
+   },
+   {
+    "w": "di",
+    "s": 3.111,
+    "e": 3.17
+   },
+   {
+    "w": "tengah",
+    "s": 3.216,
+    "e": 3.437
+   },
+   {
+    "w": "jawaban.",
+    "s": 3.518,
+    "e": 4.69
+   }
+  ]
+ },
+ "h3": {
+  "hash": "c3b9f084ec4c",
+  "teks": "Masalahnya, hampir tidak ada tempat berlatih yang mirip aslinya. Dosen tidak sempat, teman terlalu sopan, dan chatbot cuma memberi daftar pertanyaan dalam bentuk teks, tanpa suara dan tanpa selaan.",
+  "durasi": 13.839,
+  "kata": [
+   {
+    "w": "Masalahnya,",
+    "s": 0,
+    "e": 0.824
+   },
+   {
+    "w": "hampir",
+    "s": 0.998,
+    "e": 1.324
+   },
+   {
+    "w": "tidak",
+    "s": 1.37,
+    "e": 1.602
+   },
+   {
+    "w": "ada",
+    "s": 1.625,
+    "e": 1.834
+   },
+   {
+    "w": "tempat",
+    "s": 1.881,
+    "e": 2.136
+   },
+   {
+    "w": "berlatih",
+    "s": 2.194,
+    "e": 2.601
+   },
+   {
+    "w": "yang",
+    "s": 2.647,
+    "e": 2.763
+   },
+   {
+    "w": "mirip",
+    "s": 2.821,
+    "e": 3.065
+   },
+   {
+    "w": "aslinya.",
+    "s": 3.123,
+    "e": 3.68
+   },
+   {
+    "w": "Dosen",
+    "s": 4.493,
+    "e": 4.807
+   },
+   {
+    "w": "tidak",
+    "s": 4.853,
+    "e": 5.05
+   },
+   {
+    "w": "sempat,",
+    "s": 5.085,
+    "e": 5.735
+   },
+   {
+    "w": "teman",
+    "s": 5.909,
+    "e": 6.177
+   },
+   {
+    "w": "terlalu",
+    "s": 6.235,
+    "e": 6.571
+   },
+   {
+    "w": "sopan,",
+    "s": 6.629,
+    "e": 7.314
+   },
+   {
+    "w": "dan",
+    "s": 7.523,
+    "e": 7.674
+   },
+   {
+    "w": "chatbot",
+    "s": 7.744,
+    "e": 8.139
+   },
+   {
+    "w": "cuma",
+    "s": 8.185,
+    "e": 8.394
+   },
+   {
+    "w": "memberi",
+    "s": 8.44,
+    "e": 8.696
+   },
+   {
+    "w": "daftar",
+    "s": 8.742,
+    "e": 8.998
+   },
+   {
+    "w": "pertanyaan",
+    "s": 9.067,
+    "e": 9.555
+   },
+   {
+    "w": "dalam",
+    "s": 9.613,
+    "e": 9.81
+   },
+   {
+    "w": "bentuk",
+    "s": 9.857,
+    "e": 10.17
+   },
+   {
+    "w": "teks,",
+    "s": 10.252,
+    "e": 10.797
+   },
+   {
+    "w": "tanpa",
+    "s": 11.006,
+    "e": 11.401
+   },
+   {
+    "w": "suara",
+    "s": 11.447,
+    "e": 11.842
+   },
+   {
+    "w": "dan",
+    "s": 11.912,
+    "e": 12.051
+   },
+   {
+    "w": "tanpa",
+    "s": 12.121,
+    "e": 12.457
+   },
+   {
+    "w": "selaan.",
+    "s": 12.516,
+    "e": 13.839
+   }
+  ]
+ },
+ "h4": {
+  "hash": "7ba7de7d2c0e",
+  "teks": "Akibatnya, banyak mahasiswa baru pertama kali dipotong justru di sidang sungguhan.",
+  "durasi": 5.248,
+  "kata": [
+   {
+    "w": "Akibatnya,",
+    "s": 0,
+    "e": 0.685
+   },
+   {
+    "w": "banyak",
+    "s": 0.743,
+    "e": 1.057
+   },
+   {
+    "w": "mahasiswa",
+    "s": 1.115,
+    "e": 1.521
+   },
+   {
+    "w": "baru",
+    "s": 1.579,
+    "e": 1.741
+   },
+   {
+    "w": "pertama",
+    "s": 1.776,
+    "e": 2.078
+   },
+   {
+    "w": "kali",
+    "s": 2.113,
+    "e": 2.287
+   },
+   {
+    "w": "dipotong",
+    "s": 2.334,
+    "e": 2.833
+   },
+   {
+    "w": "justru",
+    "s": 3.111,
+    "e": 3.495
+   },
+   {
+    "w": "di",
+    "s": 3.541,
+    "e": 3.599
+   },
+   {
+    "w": "sidang",
+    "s": 3.646,
+    "e": 3.889
+   },
+   {
+    "w": "sungguhan.",
+    "s": 3.936,
+    "e": 5.248
+   }
+  ]
+ },
+ "tim": {
+  "hash": "780bcbd7b846",
+  "teks": "Kami tim Mama Papa Bangga, dari Institut Teknologi Sepuluh Nopember.",
+  "durasi": 4.783,
+  "kata": [
+   {
+    "w": "Kami",
+    "s": 0,
+    "e": 0.325
+   },
+   {
+    "w": "tim",
+    "s": 0.395,
+    "e": 0.534
+   },
+   {
+    "w": "Mama",
+    "s": 0.604,
+    "e": 0.871
+   },
+   {
+    "w": "Papa",
+    "s": 0.917,
+    "e": 1.149
+   },
+   {
+    "w": "Bangga,",
+    "s": 1.196,
+    "e": 1.776
+   },
+   {
+    "w": "dari",
+    "s": 1.95,
+    "e": 2.171
+   },
+   {
+    "w": "Institut",
+    "s": 2.229,
+    "e": 2.752
+   },
+   {
+    "w": "Teknologi",
+    "s": 2.81,
+    "e": 3.355
+   },
+   {
+    "w": "Sepuluh",
+    "s": 3.413,
+    "e": 3.75
+   },
+   {
+    "w": "Nopember.",
+    "s": 3.785,
+    "e": 4.783
+   }
+  ]
+ },
+ "solusi": {
+  "hash": "509e32d1bea0",
+  "teks": "Karena itu kami membuat Sidangin, simulator sidang skripsi dengan tiga penguji AI yang bersuara, membaca skripsimu, dan berani memotongmu.",
+  "durasi": 9.474,
+  "kata": [
+   {
+    "w": "Karena",
+    "s": 0,
+    "e": 0.29
+   },
+   {
+    "w": "itu",
+    "s": 0.337,
+    "e": 0.488
+   },
+   {
+    "w": "kami",
+    "s": 0.534,
+    "e": 0.743
+   },
+   {
+    "w": "membuat",
+    "s": 0.789,
+    "e": 1.115
+   },
+   {
+    "w": "Sidangin,",
+    "s": 1.161,
+    "e": 1.823
+   },
+   {
+    "w": "simulator",
+    "s": 2.032,
+    "e": 2.554
+   },
+   {
+    "w": "sidang",
+    "s": 2.601,
+    "e": 2.879
+   },
+   {
+    "w": "skripsi",
+    "s": 2.926,
+    "e": 3.344
+   },
+   {
+    "w": "dengan",
+    "s": 3.402,
+    "e": 3.599
+   },
+   {
+    "w": "tiga",
+    "s": 3.657,
+    "e": 3.889
+   },
+   {
+    "w": "penguji",
+    "s": 3.936,
+    "e": 4.319
+   },
+   {
+    "w": "AI",
+    "s": 4.4,
+    "e": 4.714
+   },
+   {
+    "w": "yang",
+    "s": 4.795,
+    "e": 4.969
+   },
+   {
+    "w": "bersuara,",
+    "s": 5.004,
+    "e": 5.735
+   },
+   {
+    "w": "membaca",
+    "s": 6.118,
+    "e": 6.49
+   },
+   {
+    "w": "skripsimu,",
+    "s": 6.536,
+    "e": 7.291
+   },
+   {
+    "w": "dan",
+    "s": 7.442,
+    "e": 7.593
+   },
+   {
+    "w": "berani",
+    "s": 7.674,
+    "e": 8.022
+   },
+   {
+    "w": "memotongmu.",
+    "s": 8.081,
+    "e": 9.474
+   }
+  ]
+ },
+ "ai0": {
+  "hash": "620d8b49c220",
+  "teks": "Ada empat komponen AI di dalamnya.",
+  "durasi": 2.043,
+  "kata": [
+   {
+    "w": "Ada",
+    "s": 0,
+    "e": 0.244
+   },
+   {
+    "w": "empat",
+    "s": 0.279,
+    "e": 0.511
+   },
+   {
+    "w": "komponen",
+    "s": 0.557,
+    "e": 0.975
+   },
+   {
+    "w": "AI",
+    "s": 1.057,
+    "e": 1.254
+   },
+   {
+    "w": "di",
+    "s": 1.312,
+    "e": 1.37
+   },
+   {
+    "w": "dalamnya.",
+    "s": 1.416,
+    "e": 2.043
+   }
+  ]
+ },
+ "ai1": {
+  "hash": "484d4ff10019",
+  "teks": "Pertama, Bedah Skripsi. Teks PDF diekstrak per halaman dan dipotong per bab, lalu model bahasa Claude mencari celah antar bab, seperti kesimpulan yang tidak menjawab rumusan masalah, atau klaim tanpa data. Setiap temuan wajib membawa kutipan dan nomor halaman, dan kode kami mengecek kutipan itu benar-benar ada di PDF. Kalau tidak ada, temuan dibuang, jadi AI tidak bisa mengarang.",
+  "durasi": 28.143,
+  "kata": [
+   {
+    "w": "Pertama,",
+    "s": 0,
+    "e": 0.813
+   },
+   {
+    "w": "Bedah",
+    "s": 1.138,
+    "e": 1.428
+   },
+   {
+    "w": "Skripsi.",
+    "s": 1.451,
+    "e": 2.101
+   },
+   {
+    "w": "Teks",
+    "s": 2.705,
+    "e": 2.961
+   },
+   {
+    "w": "PDF",
+    "s": 3.007,
+    "e": 3.402
+   },
+   {
+    "w": "diekstrak",
+    "s": 3.46,
+    "e": 3.936
+   },
+   {
+    "w": "per",
+    "s": 4.005,
+    "e": 4.098
+   },
+   {
+    "w": "halaman",
+    "s": 4.156,
+    "e": 4.54
+   },
+   {
+    "w": "dan",
+    "s": 4.586,
+    "e": 4.69
+   },
+   {
+    "w": "dipotong",
+    "s": 4.725,
+    "e": 5.12
+   },
+   {
+    "w": "per",
+    "s": 5.166,
+    "e": 5.259
+   },
+   {
+    "w": "bab,",
+    "s": 5.329,
+    "e": 5.654
+   },
+   {
+    "w": "lalu",
+    "s": 5.979,
+    "e": 6.235
+   },
+   {
+    "w": "model",
+    "s": 6.293,
+    "e": 6.56
+   },
+   {
+    "w": "bahasa",
+    "s": 6.618,
+    "e": 6.943
+   },
+   {
+    "w": "Claude",
+    "s": 6.989,
+    "e": 7.256
+   },
+   {
+    "w": "mencari",
+    "s": 7.291,
+    "e": 7.628
+   },
+   {
+    "w": "celah",
+    "s": 7.674,
+    "e": 7.93
+   },
+   {
+    "w": "antar",
+    "s": 7.964,
+    "e": 8.22
+   },
+   {
+    "w": "bab,",
+    "s": 8.278,
+    "e": 8.603
+   },
+   {
+    "w": "seperti",
+    "s": 8.777,
+    "e": 9.125
+   },
+   {
+    "w": "kesimpulan",
+    "s": 9.172,
+    "e": 9.718
+   },
+   {
+    "w": "yang",
+    "s": 9.776,
+    "e": 9.915
+   },
+   {
+    "w": "tidak",
+    "s": 9.985,
+    "e": 10.31
+   },
+   {
+    "w": "menjawab",
+    "s": 10.356,
+    "e": 10.867
+   },
+   {
+    "w": "rumusan",
+    "s": 10.937,
+    "e": 11.343
+   },
+   {
+    "w": "masalah,",
+    "s": 11.389,
+    "e": 11.993
+   },
+   {
+    "w": "atau",
+    "s": 12.202,
+    "e": 12.434
+   },
+   {
+    "w": "klaim",
+    "s": 12.481,
+    "e": 12.771
+   },
+   {
+    "w": "tanpa",
+    "s": 12.887,
+    "e": 13.212
+   },
+   {
+    "w": "data.",
+    "s": 13.259,
+    "e": 13.735
+   },
+   {
+    "w": "Setiap",
+    "s": 14.547,
+    "e": 14.93
+   },
+   {
+    "w": "temuan",
+    "s": 14.989,
+    "e": 15.418
+   },
+   {
+    "w": "wajib",
+    "s": 15.627,
+    "e": 16.033
+   },
+   {
+    "w": "membawa",
+    "s": 16.08,
+    "e": 16.393
+   },
+   {
+    "w": "kutipan",
+    "s": 16.44,
+    "e": 16.951
+   },
+   {
+    "w": "dan",
+    "s": 17.078,
+    "e": 17.264
+   },
+   {
+    "w": "nomor",
+    "s": 17.322,
+    "e": 17.589
+   },
+   {
+    "w": "halaman,",
+    "s": 17.659,
+    "e": 18.274
+   },
+   {
+    "w": "dan",
+    "s": 18.599,
+    "e": 18.797
+   },
+   {
+    "w": "kode",
+    "s": 18.866,
+    "e": 19.075
+   },
+   {
+    "w": "kami",
+    "s": 19.122,
+    "e": 19.342
+   },
+   {
+    "w": "mengecek",
+    "s": 19.389,
+    "e": 19.807
+   },
+   {
+    "w": "kutipan",
+    "s": 19.841,
+    "e": 20.248
+   },
+   {
+    "w": "itu",
+    "s": 20.317,
+    "e": 20.515
+   },
+   {
+    "w": "benar-benar",
+    "s": 20.585,
+    "e": 21.072
+   },
+   {
+    "w": "ada",
+    "s": 21.142,
+    "e": 21.293
+   },
+   {
+    "w": "di",
+    "s": 21.339,
+    "e": 21.409
+   },
+   {
+    "w": "PDF.",
+    "s": 21.455,
+    "e": 22.094
+   },
+   {
+    "w": "Kalau",
+    "s": 22.907,
+    "e": 23.162
+   },
+   {
+    "w": "tidak",
+    "s": 23.197,
+    "e": 23.475
+   },
+   {
+    "w": "ada,",
+    "s": 23.51,
+    "e": 24.056
+   },
+   {
+    "w": "temuan",
+    "s": 24.172,
+    "e": 24.567
+   },
+   {
+    "w": "dibuang,",
+    "s": 24.625,
+    "e": 25.229
+   },
+   {
+    "w": "jadi",
+    "s": 25.403,
+    "e": 25.623
+   },
+   {
+    "w": "AI",
+    "s": 25.705,
+    "e": 26.076
+   },
+   {
+    "w": "tidak",
+    "s": 26.157,
+    "e": 26.459
+   },
+   {
+    "w": "bisa",
+    "s": 26.506,
+    "e": 26.796
+   },
+   {
+    "w": "mengarang.",
+    "s": 26.854,
+    "e": 28.143
+   }
+  ]
+ },
+ "ai2": {
+  "hash": "b033db3ff059",
+  "teks": "Kedua, tiga penguji dengan persona dan suara berbeda. Sebuah Moderator memutuskan siapa yang bertanya dan kapan jawaban dikejar.",
+  "durasi": 8.499,
+  "kata": [
+   {
+    "w": "Kedua,",
+    "s": 0,
+    "e": 0.627
+   },
+   {
+    "w": "tiga",
+    "s": 0.836,
+    "e": 1.068
+   },
+   {
+    "w": "penguji",
+    "s": 1.126,
+    "e": 1.533
+   },
+   {
+    "w": "dengan",
+    "s": 1.579,
+    "e": 1.776
+   },
+   {
+    "w": "persona",
+    "s": 1.846,
+    "e": 2.218
+   },
+   {
+    "w": "dan",
+    "s": 2.264,
+    "e": 2.38
+   },
+   {
+    "w": "suara",
+    "s": 2.45,
+    "e": 2.752
+   },
+   {
+    "w": "berbeda.",
+    "s": 2.81,
+    "e": 3.483
+   },
+   {
+    "w": "Sebuah",
+    "s": 3.994,
+    "e": 4.319
+   },
+   {
+    "w": "Moderator",
+    "s": 4.377,
+    "e": 4.853
+   },
+   {
+    "w": "memutuskan",
+    "s": 4.899,
+    "e": 5.433
+   },
+   {
+    "w": "siapa",
+    "s": 5.492,
+    "e": 5.793
+   },
+   {
+    "w": "yang",
+    "s": 5.817,
+    "e": 5.921
+   },
+   {
+    "w": "bertanya",
+    "s": 5.956,
+    "e": 6.339
+   },
+   {
+    "w": "dan",
+    "s": 6.397,
+    "e": 6.525
+   },
+   {
+    "w": "kapan",
+    "s": 6.594,
+    "e": 6.931
+   },
+   {
+    "w": "jawaban",
+    "s": 6.989,
+    "e": 7.396
+   },
+   {
+    "w": "dikejar.",
+    "s": 7.442,
+    "e": 8.499
+   }
+  ]
+ },
+ "ai3": {
+  "hash": "46723c4d13ff",
+  "teks": "Ketiga, detektor selaan di browser yang memantau durasi jawaban, jumlah \"eee\", dan jawaban yang keluar topik.",
+  "durasi": 8.731,
+  "kata": [
+   {
+    "w": "Ketiga,",
+    "s": 0,
+    "e": 0.743
+   },
+   {
+    "w": "detektor",
+    "s": 1.126,
+    "e": 1.683
+   },
+   {
+    "w": "selaan",
+    "s": 1.8,
+    "e": 2.159
+   },
+   {
+    "w": "di",
+    "s": 2.206,
+    "e": 2.276
+   },
+   {
+    "w": "browser",
+    "s": 2.322,
+    "e": 2.786
+   },
+   {
+    "w": "yang",
+    "s": 2.961,
+    "e": 3.146
+   },
+   {
+    "w": "memantau",
+    "s": 3.181,
+    "e": 3.646
+   },
+   {
+    "w": "durasi",
+    "s": 3.704,
+    "e": 4.098
+   },
+   {
+    "w": "jawaban,",
+    "s": 4.156,
+    "e": 4.772
+   },
+   {
+    "w": "jumlah",
+    "s": 4.981,
+    "e": 5.399
+   },
+   {
+    "w": "\"eee\",",
+    "s": 5.445,
+    "e": 5.898
+   },
+   {
+    "w": "dan",
+    "s": 6.177,
+    "e": 6.374
+   },
+   {
+    "w": "jawaban",
+    "s": 6.455,
+    "e": 6.966
+   },
+   {
+    "w": "yang",
+    "s": 7.036,
+    "e": 7.163
+   },
+   {
+    "w": "keluar",
+    "s": 7.198,
+    "e": 7.465
+   },
+   {
+    "w": "topik.",
+    "s": 7.523,
+    "e": 8.731
+   }
+  ]
+ },
+ "ai4": {
+  "hash": "10f45360ba59",
+  "teks": "Keempat, Penilai yang memberi skor dengan rubrik lima dimensi.",
+  "durasi": 4.319,
+  "kata": [
+   {
+    "w": "Keempat,",
+    "s": 0,
+    "e": 0.766
+   },
+   {
+    "w": "Penilai",
+    "s": 0.917,
+    "e": 1.335
+   },
+   {
+    "w": "yang",
+    "s": 1.358,
+    "e": 1.486
+   },
+   {
+    "w": "memberi",
+    "s": 1.521,
+    "e": 1.858
+   },
+   {
+    "w": "skor",
+    "s": 1.916,
+    "e": 2.206
+   },
+   {
+    "w": "dengan",
+    "s": 2.287,
+    "e": 2.531
+   },
+   {
+    "w": "rubrik",
+    "s": 2.612,
+    "e": 2.961
+   },
+   {
+    "w": "lima",
+    "s": 3.053,
+    "e": 3.309
+   },
+   {
+    "w": "dimensi.",
+    "s": 3.355,
+    "e": 4.319
+   }
+  ]
+ },
+ "w1": {
+  "hash": "4a79c8632d7a",
+  "teks": "Pengguna mendaftar, mengisi tanggal sidangnya, lalu menyetujui ketentuan privasi. Skripsi tidak dipakai untuk melatih model, dan bisa dihapus kapan saja.",
+  "durasi": 11.192,
+  "kata": [
+   {
+    "w": "Pengguna",
+    "s": 0,
+    "e": 0.418
+   },
+   {
+    "w": "mendaftar,",
+    "s": 0.464,
+    "e": 1.289
+   },
+   {
+    "w": "mengisi",
+    "s": 1.463,
+    "e": 1.846
+   },
+   {
+    "w": "tanggal",
+    "s": 1.904,
+    "e": 2.194
+   },
+   {
+    "w": "sidangnya,",
+    "s": 2.252,
+    "e": 2.949
+   },
+   {
+    "w": "lalu",
+    "s": 3.158,
+    "e": 3.367
+   },
+   {
+    "w": "menyetujui",
+    "s": 3.413,
+    "e": 3.971
+   },
+   {
+    "w": "ketentuan",
+    "s": 4.017,
+    "e": 4.481
+   },
+   {
+    "w": "privasi.",
+    "s": 4.54,
+    "e": 5.224
+   },
+   {
+    "w": "Skripsi",
+    "s": 5.921,
+    "e": 6.385
+   },
+   {
+    "w": "tidak",
+    "s": 6.455,
+    "e": 6.676
+   },
+   {
+    "w": "dipakai",
+    "s": 6.699,
+    "e": 7.117
+   },
+   {
+    "w": "untuk",
+    "s": 7.175,
+    "e": 7.407
+   },
+   {
+    "w": "melatih",
+    "s": 7.465,
+    "e": 7.814
+   },
+   {
+    "w": "model,",
+    "s": 7.86,
+    "e": 8.44
+   },
+   {
+    "w": "dan",
+    "s": 8.649,
+    "e": 8.8
+   },
+   {
+    "w": "bisa",
+    "s": 8.87,
+    "e": 9.079
+   },
+   {
+    "w": "dihapus",
+    "s": 9.125,
+    "e": 9.543
+   },
+   {
+    "w": "kapan",
+    "s": 9.613,
+    "e": 9.892
+   },
+   {
+    "w": "saja.",
+    "s": 9.95,
+    "e": 11.192
+   }
+  ]
+ },
+ "w2": {
+  "hash": "3fc8161cd565",
+  "teks": "Setelah PDF diunggah, lima tahap bedah berjalan, dan hasilnya…",
+  "durasi": 4.923,
+  "kata": [
+   {
+    "w": "Setelah",
+    "s": 0,
+    "e": 0.418
+   },
+   {
+    "w": "PDF",
+    "s": 0.476,
+    "e": 0.824
+   },
+   {
+    "w": "diunggah,",
+    "s": 0.894,
+    "e": 1.486
+   },
+   {
+    "w": "lima",
+    "s": 1.695,
+    "e": 1.927
+   },
+   {
+    "w": "tahap",
+    "s": 1.985,
+    "e": 2.241
+   },
+   {
+    "w": "bedah",
+    "s": 2.299,
+    "e": 2.543
+   },
+   {
+    "w": "berjalan,",
+    "s": 2.577,
+    "e": 3.204
+   },
+   {
+    "w": "dan",
+    "s": 3.379,
+    "e": 3.576
+   },
+   {
+    "w": "hasilnya…",
+    "s": 3.646,
+    "e": 4.923
+   }
+  ]
+ },
+ "w3": {
+  "hash": "0555e319bc05",
+  "teks": "Peta Rawan. Tiap bab menjadi pulau, dan tiap pin adalah titik lemah. Merah berarti risiko tinggi, dan garis merah putus-putus menandai logika yang putus antar bab. Pin paling rawan: sampel cuma tiga puluh orang, lengkap dengan pertanyaan yang kemungkinan keluar. Satu klik, dan PDF langsung melompat ke kutipan yang distabilo.",
+  "durasi": 24.103,
+  "kata": [
+   {
+    "w": "Peta",
+    "s": 0,
+    "e": 0.325
+   },
+   {
+    "w": "Rawan.",
+    "s": 0.383,
+    "e": 0.871
+   },
+   {
+    "w": "Tiap",
+    "s": 1.382,
+    "e": 1.695
+   },
+   {
+    "w": "bab",
+    "s": 1.753,
+    "e": 1.892
+   },
+   {
+    "w": "menjadi",
+    "s": 1.95,
+    "e": 2.252
+   },
+   {
+    "w": "pulau,",
+    "s": 2.31,
+    "e": 2.879
+   },
+   {
+    "w": "dan",
+    "s": 3.007,
+    "e": 3.158
+   },
+   {
+    "w": "tiap",
+    "s": 3.228,
+    "e": 3.553
+   },
+   {
+    "w": "pin",
+    "s": 3.576,
+    "e": 3.82
+   },
+   {
+    "w": "adalah",
+    "s": 3.901,
+    "e": 4.261
+   },
+   {
+    "w": "titik",
+    "s": 4.296,
+    "e": 4.574
+   },
+   {
+    "w": "lemah.",
+    "s": 4.632,
+    "e": 5.039
+   },
+   {
+    "w": "Merah",
+    "s": 5.735,
+    "e": 6.118
+   },
+   {
+    "w": "berarti",
+    "s": 6.188,
+    "e": 6.653
+   },
+   {
+    "w": "risiko",
+    "s": 6.722,
+    "e": 7.082
+   },
+   {
+    "w": "tinggi,",
+    "s": 7.152,
+    "e": 7.721
+   },
+   {
+    "w": "dan",
+    "s": 7.93,
+    "e": 8.092
+   },
+   {
+    "w": "garis",
+    "s": 8.173,
+    "e": 8.464
+   },
+   {
+    "w": "merah",
+    "s": 8.533,
+    "e": 8.777
+   },
+   {
+    "w": "putus-putus",
+    "s": 8.824,
+    "e": 9.578
+   },
+   {
+    "w": "menandai",
+    "s": 9.752,
+    "e": 10.228
+   },
+   {
+    "w": "logika",
+    "s": 10.286,
+    "e": 10.681
+   },
+   {
+    "w": "yang",
+    "s": 10.739,
+    "e": 10.879
+   },
+   {
+    "w": "putus",
+    "s": 10.925,
+    "e": 11.238
+   },
+   {
+    "w": "antar",
+    "s": 11.331,
+    "e": 11.587
+   },
+   {
+    "w": "bab.",
+    "s": 11.645,
+    "e": 12.005
+   },
+   {
+    "w": "Pin",
+    "s": 12.388,
+    "e": 12.608
+   },
+   {
+    "w": "paling",
+    "s": 12.69,
+    "e": 12.98
+   },
+   {
+    "w": "rawan:",
+    "s": 13.026,
+    "e": 13.584
+   },
+   {
+    "w": "sampel",
+    "s": 13.828,
+    "e": 14.269
+   },
+   {
+    "w": "cuma",
+    "s": 14.339,
+    "e": 14.571
+   },
+   {
+    "w": "tiga",
+    "s": 14.641,
+    "e": 14.942
+   },
+   {
+    "w": "puluh",
+    "s": 15.001,
+    "e": 15.256
+   },
+   {
+    "w": "orang,",
+    "s": 15.291,
+    "e": 15.744
+   },
+   {
+    "w": "lengkap",
+    "s": 15.953,
+    "e": 16.347
+   },
+   {
+    "w": "dengan",
+    "s": 16.463,
+    "e": 16.719
+   },
+   {
+    "w": "pertanyaan",
+    "s": 16.777,
+    "e": 17.334
+   },
+   {
+    "w": "yang",
+    "s": 17.404,
+    "e": 17.543
+   },
+   {
+    "w": "kemungkinan",
+    "s": 17.624,
+    "e": 18.228
+   },
+   {
+    "w": "keluar.",
+    "s": 18.298,
+    "e": 18.832
+   },
+   {
+    "w": "Satu",
+    "s": 19.528,
+    "e": 19.819
+   },
+   {
+    "w": "klik,",
+    "s": 19.888,
+    "e": 20.271
+   },
+   {
+    "w": "dan",
+    "s": 20.388,
+    "e": 20.538
+   },
+   {
+    "w": "PDF",
+    "s": 20.608,
+    "e": 21.049
+   },
+   {
+    "w": "langsung",
+    "s": 21.131,
+    "e": 21.467
+   },
+   {
+    "w": "melompat",
+    "s": 21.502,
+    "e": 21.874
+   },
+   {
+    "w": "ke",
+    "s": 21.932,
+    "e": 21.99
+   },
+   {
+    "w": "kutipan",
+    "s": 22.036,
+    "e": 22.477
+   },
+   {
+    "w": "yang",
+    "s": 22.547,
+    "e": 22.698
+   },
+   {
+    "w": "distabilo.",
+    "s": 22.756,
+    "e": 24.103
+   }
+  ]
+ },
+ "w4": {
+  "hash": "b2d0e2c87fcd",
+  "teks": "Pilih tingkat penguji, misalnya Killer, lalu mode suara atau teks, dan catat seberapa tegang kamu sekarang.",
+  "durasi": 7.43,
+  "kata": [
+   {
+    "w": "Pilih",
+    "s": 0,
+    "e": 0.325
+   },
+   {
+    "w": "tingkat",
+    "s": 0.36,
+    "e": 0.65
+   },
+   {
+    "w": "penguji,",
+    "s": 0.685,
+    "e": 1.3
+   },
+   {
+    "w": "misalnya",
+    "s": 1.428,
+    "e": 1.834
+   },
+   {
+    "w": "Killer,",
+    "s": 1.892,
+    "e": 2.403
+   },
+   {
+    "w": "lalu",
+    "s": 2.786,
+    "e": 2.995
+   },
+   {
+    "w": "mode",
+    "s": 3.042,
+    "e": 3.251
+   },
+   {
+    "w": "suara",
+    "s": 3.297,
+    "e": 3.646
+   },
+   {
+    "w": "atau",
+    "s": 3.692,
+    "e": 3.889
+   },
+   {
+    "w": "teks,",
+    "s": 3.947,
+    "e": 4.435
+   },
+   {
+    "w": "dan",
+    "s": 4.679,
+    "e": 4.853
+   },
+   {
+    "w": "catat",
+    "s": 4.934,
+    "e": 5.259
+   },
+   {
+    "w": "seberapa",
+    "s": 5.317,
+    "e": 5.712
+   },
+   {
+    "w": "tegang",
+    "s": 5.77,
+    "e": 6.06
+   },
+   {
+    "w": "kamu",
+    "s": 6.095,
+    "e": 6.362
+   },
+   {
+    "w": "sekarang.",
+    "s": 6.397,
+    "e": 7.43
+   }
+  ]
+ },
+ "w5a": {
+  "hash": "fd451847ab66",
+  "teks": "Jawabanmu jadi takarir secara langsung, dan setiap \"eee\" dihitung. Di tingkat Killer, empat \"eee\" dalam tiga puluh detik sudah cukup untuk dipotong.",
+  "durasi": 10.17,
+  "kata": [
+   {
+    "w": "Jawabanmu",
+    "s": 0,
+    "e": 0.639
+   },
+   {
+    "w": "jadi",
+    "s": 0.708,
+    "e": 0.882
+   },
+   {
+    "w": "takarir",
+    "s": 0.929,
+    "e": 1.382
+   },
+   {
+    "w": "secara",
+    "s": 1.44,
+    "e": 1.695
+   },
+   {
+    "w": "langsung,",
+    "s": 1.741,
+    "e": 2.287
+   },
+   {
+    "w": "dan",
+    "s": 2.438,
+    "e": 2.589
+   },
+   {
+    "w": "setiap",
+    "s": 2.67,
+    "e": 3.158
+   },
+   {
+    "w": "\"eee\"",
+    "s": 3.402,
+    "e": 3.785
+   },
+   {
+    "w": "dihitung.",
+    "s": 3.82,
+    "e": 4.4
+   },
+   {
+    "w": "Di",
+    "s": 4.725,
+    "e": 4.853
+   },
+   {
+    "w": "tingkat",
+    "s": 4.899,
+    "e": 5.201
+   },
+   {
+    "w": "Killer,",
+    "s": 5.248,
+    "e": 5.735
+   },
+   {
+    "w": "empat",
+    "s": 5.782,
+    "e": 6.188
+   },
+   {
+    "w": "\"eee\"",
+    "s": 6.223,
+    "e": 6.594
+   },
+   {
+    "w": "dalam",
+    "s": 6.641,
+    "e": 6.885
+   },
+   {
+    "w": "tiga",
+    "s": 6.943,
+    "e": 7.245
+   },
+   {
+    "w": "puluh",
+    "s": 7.279,
+    "e": 7.5
+   },
+   {
+    "w": "detik",
+    "s": 7.535,
+    "e": 7.802
+   },
+   {
+    "w": "sudah",
+    "s": 7.848,
+    "e": 8.046
+   },
+   {
+    "w": "cukup",
+    "s": 8.069,
+    "e": 8.371
+   },
+   {
+    "w": "untuk",
+    "s": 8.487,
+    "e": 8.766
+   },
+   {
+    "w": "dipotong.",
+    "s": 8.812,
+    "e": 10.17
+   }
+  ]
+ },
+ "w5b": {
+  "hash": "f24bb4750fe1",
+  "teks": "Di mode teks, penguji menyela kalau jawaban lewat dari seratus dua puluh kata.",
+  "durasi": 5.433,
+  "kata": [
+   {
+    "w": "Di",
+    "s": 0,
+    "e": 0.139
+   },
+   {
+    "w": "mode",
+    "s": 0.197,
+    "e": 0.406
+   },
+   {
+    "w": "teks,",
+    "s": 0.464,
+    "e": 0.987
+   },
+   {
+    "w": "penguji",
+    "s": 1.138,
+    "e": 1.533
+   },
+   {
+    "w": "menyela",
+    "s": 1.579,
+    "e": 1.916
+   },
+   {
+    "w": "kalau",
+    "s": 1.974,
+    "e": 2.159
+   },
+   {
+    "w": "jawaban",
+    "s": 2.218,
+    "e": 2.589
+   },
+   {
+    "w": "lewat",
+    "s": 2.647,
+    "e": 2.914
+   },
+   {
+    "w": "dari",
+    "s": 2.961,
+    "e": 3.146
+   },
+   {
+    "w": "seratus",
+    "s": 3.216,
+    "e": 3.692
+   },
+   {
+    "w": "dua",
+    "s": 3.773,
+    "e": 3.971
+   },
+   {
+    "w": "puluh",
+    "s": 4.017,
+    "e": 4.249
+   },
+   {
+    "w": "kata.",
+    "s": 4.272,
+    "e": 5.433
+   }
+  ]
+ },
+ "w6": {
+  "hash": "d647e8f2c0dc",
+  "teks": "Setelah sidang, keluar rapor: skor total, lima dimensi rubrik, jumlah \"eee\" per menit, tempo bicara, dan berapa kali dipotong. Tiap pertanyaan punya kerangka jawaban ideal, lengkap dengan halaman buktinya di skripsimu sendiri.",
+  "durasi": 16.672,
+  "kata": [
+   {
+    "w": "Setelah",
+    "s": 0,
+    "e": 0.383
+   },
+   {
+    "w": "sidang,",
+    "s": 0.418,
+    "e": 0.848
+   },
+   {
+    "w": "keluar",
+    "s": 0.894,
+    "e": 1.231
+   },
+   {
+    "w": "rapor:",
+    "s": 1.254,
+    "e": 1.834
+   },
+   {
+    "w": "skor",
+    "s": 2.159,
+    "e": 2.403
+   },
+   {
+    "w": "total,",
+    "s": 2.473,
+    "e": 3.158
+   },
+   {
+    "w": "lima",
+    "s": 3.483,
+    "e": 3.75
+   },
+   {
+    "w": "dimensi",
+    "s": 3.808,
+    "e": 4.18
+   },
+   {
+    "w": "rubrik,",
+    "s": 4.226,
+    "e": 4.795
+   },
+   {
+    "w": "jumlah",
+    "s": 5.004,
+    "e": 5.422
+   },
+   {
+    "w": "\"eee\"",
+    "s": 5.457,
+    "e": 5.851
+   },
+   {
+    "w": "per",
+    "s": 5.933,
+    "e": 6.072
+   },
+   {
+    "w": "menit,",
+    "s": 6.142,
+    "e": 6.606
+   },
+   {
+    "w": "tempo",
+    "s": 6.757,
+    "e": 7.094
+   },
+   {
+    "w": "bicara,",
+    "s": 7.152,
+    "e": 7.744
+   },
+   {
+    "w": "dan",
+    "s": 7.895,
+    "e": 8.034
+   },
+   {
+    "w": "berapa",
+    "s": 8.092,
+    "e": 8.371
+   },
+   {
+    "w": "kali",
+    "s": 8.417,
+    "e": 8.615
+   },
+   {
+    "w": "dipotong.",
+    "s": 8.661,
+    "e": 9.334
+   },
+   {
+    "w": "Tiap",
+    "s": 10.031,
+    "e": 10.333
+   },
+   {
+    "w": "pertanyaan",
+    "s": 10.368,
+    "e": 10.96
+   },
+   {
+    "w": "punya",
+    "s": 11.029,
+    "e": 11.25
+   },
+   {
+    "w": "kerangka",
+    "s": 11.308,
+    "e": 11.68
+   },
+   {
+    "w": "jawaban",
+    "s": 11.761,
+    "e": 12.144
+   },
+   {
+    "w": "ideal,",
+    "s": 12.225,
+    "e": 12.852
+   },
+   {
+    "w": "lengkap",
+    "s": 13.096,
+    "e": 13.468
+   },
+   {
+    "w": "dengan",
+    "s": 13.538,
+    "e": 13.735
+   },
+   {
+    "w": "halaman",
+    "s": 13.793,
+    "e": 14.188
+   },
+   {
+    "w": "buktinya",
+    "s": 14.246,
+    "e": 14.675
+   },
+   {
+    "w": "di",
+    "s": 14.733,
+    "e": 14.815
+   },
+   {
+    "w": "skripsimu",
+    "s": 14.861,
+    "e": 15.384
+   },
+   {
+    "w": "sendiri.",
+    "s": 15.418,
+    "e": 16.672
+   }
+  ]
+ },
+ "w7": {
+  "hash": "02b8f1000f3e",
+  "teks": "Topik terlemah langsung bisa dilatih ulang selama lima menit. Di sini, skor dasar ukuran sampel naik dari dua koma empat menjadi empat, tanpa satu pun \"eee\".",
+  "durasi": 11.146,
+  "kata": [
+   {
+    "w": "Topik",
+    "s": 0,
+    "e": 0.383
+   },
+   {
+    "w": "terlemah",
+    "s": 0.441,
+    "e": 0.801
+   },
+   {
+    "w": "langsung",
+    "s": 0.859,
+    "e": 1.161
+   },
+   {
+    "w": "bisa",
+    "s": 1.196,
+    "e": 1.393
+   },
+   {
+    "w": "dilatih",
+    "s": 1.44,
+    "e": 1.834
+   },
+   {
+    "w": "ulang",
+    "s": 1.869,
+    "e": 2.136
+   },
+   {
+    "w": "selama",
+    "s": 2.218,
+    "e": 2.577
+   },
+   {
+    "w": "lima",
+    "s": 2.635,
+    "e": 2.891
+   },
+   {
+    "w": "menit.",
+    "s": 2.949,
+    "e": 3.367
+   },
+   {
+    "w": "Di",
+    "s": 3.971,
+    "e": 4.087
+   },
+   {
+    "w": "sini,",
+    "s": 4.122,
+    "e": 4.389
+   },
+   {
+    "w": "skor",
+    "s": 4.412,
+    "e": 4.667
+   },
+   {
+    "w": "dasar",
+    "s": 4.737,
+    "e": 5.039
+   },
+   {
+    "w": "ukuran",
+    "s": 5.108,
+    "e": 5.422
+   },
+   {
+    "w": "sampel",
+    "s": 5.492,
+    "e": 5.805
+   },
+   {
+    "w": "naik",
+    "s": 5.886,
+    "e": 6.084
+   },
+   {
+    "w": "dari",
+    "s": 6.153,
+    "e": 6.316
+   },
+   {
+    "w": "dua",
+    "s": 6.374,
+    "e": 6.594
+   },
+   {
+    "w": "koma",
+    "s": 6.653,
+    "e": 6.954
+   },
+   {
+    "w": "empat",
+    "s": 6.989,
+    "e": 7.256
+   },
+   {
+    "w": "menjadi",
+    "s": 7.314,
+    "e": 7.651
+   },
+   {
+    "w": "empat,",
+    "s": 7.686,
+    "e": 8.173
+   },
+   {
+    "w": "tanpa",
+    "s": 8.324,
+    "e": 8.673
+   },
+   {
+    "w": "satu",
+    "s": 8.719,
+    "e": 8.963
+   },
+   {
+    "w": "pun",
+    "s": 9.021,
+    "e": 9.253
+   },
+   {
+    "w": "\"eee\".",
+    "s": 9.346,
+    "e": 11.146
+   }
+  ]
+ },
+ "w8": {
+  "hash": "404f77917e1d",
+  "teks": "Riwayat menunjukkan skor yang naik dan rasa tegang yang turun dari sesi ke sesi, sampai kamu benar-benar siap.",
+  "durasi": 7.709,
+  "kata": [
+   {
+    "w": "Riwayat",
+    "s": 0,
+    "e": 0.441
+   },
+   {
+    "w": "menunjukkan",
+    "s": 0.499,
+    "e": 1.033
+   },
+   {
+    "w": "skor",
+    "s": 1.091,
+    "e": 1.324
+   },
+   {
+    "w": "yang",
+    "s": 1.393,
+    "e": 1.533
+   },
+   {
+    "w": "naik",
+    "s": 1.602,
+    "e": 1.811
+   },
+   {
+    "w": "dan",
+    "s": 1.892,
+    "e": 2.009
+   },
+   {
+    "w": "rasa",
+    "s": 2.09,
+    "e": 2.322
+   },
+   {
+    "w": "tegang",
+    "s": 2.38,
+    "e": 2.705
+   },
+   {
+    "w": "yang",
+    "s": 2.775,
+    "e": 2.891
+   },
+   {
+    "w": "turun",
+    "s": 2.937,
+    "e": 3.193
+   },
+   {
+    "w": "dari",
+    "s": 3.239,
+    "e": 3.413
+   },
+   {
+    "w": "sesi",
+    "s": 3.448,
+    "e": 3.727
+   },
+   {
+    "w": "ke",
+    "s": 3.773,
+    "e": 3.843
+   },
+   {
+    "w": "sesi,",
+    "s": 3.889,
+    "e": 4.377
+   },
+   {
+    "w": "sampai",
+    "s": 4.656,
+    "e": 5.004
+   },
+   {
+    "w": "kamu",
+    "s": 5.05,
+    "e": 5.399
+   },
+   {
+    "w": "benar-benar",
+    "s": 5.48,
+    "e": 6.014
+   },
+   {
+    "w": "siap.",
+    "s": 6.084,
+    "e": 7.709
+   }
+  ]
+ },
+ "f1": {
+  "hash": "83ccce626caa",
+  "teks": "Prototipe ini sudah bisa dicoba dari awal sampai akhir di browser, dengan data contoh. Versi penuhnya memakai layanan yang sudah matang dan mendukung bahasa Indonesia: Claude untuk penalaran, Deepgram dan ElevenLabs untuk suara, serta Supabase untuk data yang hanya bisa diakses pemiliknya.",
+  "durasi": 19.597,
+  "kata": [
+   {
+    "w": "Prototipe",
+    "s": 0,
+    "e": 0.546
+   },
+   {
+    "w": "ini",
+    "s": 0.569,
+    "e": 0.697
+   },
+   {
+    "w": "sudah",
+    "s": 0.743,
+    "e": 0.964
+   },
+   {
+    "w": "bisa",
+    "s": 0.987,
+    "e": 1.173
+   },
+   {
+    "w": "dicoba",
+    "s": 1.219,
+    "e": 1.753
+   },
+   {
+    "w": "dari",
+    "s": 1.962,
+    "e": 2.171
+   },
+   {
+    "w": "awal",
+    "s": 2.218,
+    "e": 2.45
+   },
+   {
+    "w": "sampai",
+    "s": 2.508,
+    "e": 2.786
+   },
+   {
+    "w": "akhir",
+    "s": 2.821,
+    "e": 3.088
+   },
+   {
+    "w": "di",
+    "s": 3.146,
+    "e": 3.204
+   },
+   {
+    "w": "browser,",
+    "s": 3.251,
+    "e": 3.82
+   },
+   {
+    "w": "dengan",
+    "s": 4.029,
+    "e": 4.272
+   },
+   {
+    "w": "data",
+    "s": 4.319,
+    "e": 4.505
+   },
+   {
+    "w": "contoh.",
+    "s": 4.563,
+    "e": 5.062
+   },
+   {
+    "w": "Versi",
+    "s": 5.759,
+    "e": 6.118
+   },
+   {
+    "w": "penuhnya",
+    "s": 6.188,
+    "e": 6.606
+   },
+   {
+    "w": "memakai",
+    "s": 6.664,
+    "e": 7.047
+   },
+   {
+    "w": "layanan",
+    "s": 7.094,
+    "e": 7.488
+   },
+   {
+    "w": "yang",
+    "s": 7.546,
+    "e": 7.651
+   },
+   {
+    "w": "sudah",
+    "s": 7.686,
+    "e": 7.906
+   },
+   {
+    "w": "matang",
+    "s": 7.964,
+    "e": 8.359
+   },
+   {
+    "w": "dan",
+    "s": 8.603,
+    "e": 8.777
+   },
+   {
+    "w": "mendukung",
+    "s": 8.835,
+    "e": 9.276
+   },
+   {
+    "w": "bahasa",
+    "s": 9.323,
+    "e": 9.601
+   },
+   {
+    "w": "Indonesia:",
+    "s": 9.659,
+    "e": 10.437
+   },
+   {
+    "w": "Claude",
+    "s": 10.82,
+    "e": 11.111
+   },
+   {
+    "w": "untuk",
+    "s": 11.157,
+    "e": 11.401
+   },
+   {
+    "w": "penalaran,",
+    "s": 11.447,
+    "e": 12.248
+   },
+   {
+    "w": "Deepgram",
+    "s": 12.573,
+    "e": 13.084
+   },
+   {
+    "w": "dan",
+    "s": 13.328,
+    "e": 13.502
+   },
+   {
+    "w": "ElevenLabs",
+    "s": 13.595,
+    "e": 14.199
+   },
+   {
+    "w": "untuk",
+    "s": 14.268,
+    "e": 14.477
+   },
+   {
+    "w": "suara,",
+    "s": 14.512,
+    "e": 15.058
+   },
+   {
+    "w": "serta",
+    "s": 15.232,
+    "e": 15.522
+   },
+   {
+    "w": "Supabase",
+    "s": 15.592,
+    "e": 16.277
+   },
+   {
+    "w": "untuk",
+    "s": 16.451,
+    "e": 16.707
+   },
+   {
+    "w": "data",
+    "s": 16.753,
+    "e": 17.008
+   },
+   {
+    "w": "yang",
+    "s": 17.066,
+    "e": 17.183
+   },
+   {
+    "w": "hanya",
+    "s": 17.217,
+    "e": 17.426
+   },
+   {
+    "w": "bisa",
+    "s": 17.473,
+    "e": 17.693
+   },
+   {
+    "w": "diakses",
+    "s": 17.74,
+    "e": 18.135
+   },
+   {
+    "w": "pemiliknya.",
+    "s": 18.204,
+    "e": 19.597
+   }
+  ]
+ },
+ "f2": {
+  "hash": "6445e2c6710d",
+  "teks": "Dampaknya, mahasiswa menemukan titik lemah skripsinya sebelum dosen menemukannya, terbiasa dipotong sebelum hari H, dan bisa melihat perkembangannya dengan angka. Target kami, rasa tegang turun minimal dua poin setelah tiga sesi. Ke depannya, kampus bisa menyediakan Sidangin untuk semua mahasiswa tingkat akhir tanpa menambah beban dosen.",
+  "durasi": 23.034,
+  "kata": [
+   {
+    "w": "Dampaknya,",
+    "s": 0,
+    "e": 0.836
+   },
+   {
+    "w": "mahasiswa",
+    "s": 1.161,
+    "e": 1.672
+   },
+   {
+    "w": "menemukan",
+    "s": 1.707,
+    "e": 2.159
+   },
+   {
+    "w": "titik",
+    "s": 2.206,
+    "e": 2.461
+   },
+   {
+    "w": "lemah",
+    "s": 2.519,
+    "e": 2.717
+   },
+   {
+    "w": "skripsinya",
+    "s": 2.74,
+    "e": 3.379
+   },
+   {
+    "w": "sebelum",
+    "s": 3.46,
+    "e": 3.889
+   },
+   {
+    "w": "dosen",
+    "s": 3.947,
+    "e": 4.238
+   },
+   {
+    "w": "menemukannya,",
+    "s": 4.296,
+    "e": 5.108
+   },
+   {
+    "w": "terbiasa",
+    "s": 5.317,
+    "e": 5.828
+   },
+   {
+    "w": "dipotong",
+    "s": 5.875,
+    "e": 6.385
+   },
+   {
+    "w": "sebelum",
+    "s": 6.432,
+    "e": 6.745
+   },
+   {
+    "w": "hari",
+    "s": 6.803,
+    "e": 6.978
+   },
+   {
+    "w": "H,",
+    "s": 7.036,
+    "e": 7.407
+   },
+   {
+    "w": "dan",
+    "s": 7.651,
+    "e": 7.79
+   },
+   {
+    "w": "bisa",
+    "s": 7.86,
+    "e": 8.104
+   },
+   {
+    "w": "melihat",
+    "s": 8.162,
+    "e": 8.475
+   },
+   {
+    "w": "perkembangannya",
+    "s": 8.522,
+    "e": 9.172
+   },
+   {
+    "w": "dengan",
+    "s": 9.23,
+    "e": 9.509
+   },
+   {
+    "w": "angka.",
+    "s": 9.59,
+    "e": 10.066
+   },
+   {
+    "w": "Target",
+    "s": 10.391,
+    "e": 10.774
+   },
+   {
+    "w": "kami,",
+    "s": 10.82,
+    "e": 11.331
+   },
+   {
+    "w": "rasa",
+    "s": 11.505,
+    "e": 11.749
+   },
+   {
+    "w": "tegang",
+    "s": 11.807,
+    "e": 12.097
+   },
+   {
+    "w": "turun",
+    "s": 12.144,
+    "e": 12.376
+   },
+   {
+    "w": "minimal",
+    "s": 12.422,
+    "e": 12.759
+   },
+   {
+    "w": "dua",
+    "s": 12.805,
+    "e": 13.003
+   },
+   {
+    "w": "poin",
+    "s": 13.049,
+    "e": 13.305
+   },
+   {
+    "w": "setelah",
+    "s": 13.351,
+    "e": 13.676
+   },
+   {
+    "w": "tiga",
+    "s": 13.711,
+    "e": 14.024
+   },
+   {
+    "w": "sesi.",
+    "s": 14.059,
+    "e": 14.593
+   },
+   {
+    "w": "Ke",
+    "s": 15.29,
+    "e": 15.406
+   },
+   {
+    "w": "depannya,",
+    "s": 15.441,
+    "e": 16.114
+   },
+   {
+    "w": "kampus",
+    "s": 16.265,
+    "e": 16.66
+   },
+   {
+    "w": "bisa",
+    "s": 16.741,
+    "e": 16.973
+   },
+   {
+    "w": "menyediakan",
+    "s": 17.031,
+    "e": 17.589
+   },
+   {
+    "w": "Sidangin",
+    "s": 17.658,
+    "e": 18.111
+   },
+   {
+    "w": "untuk",
+    "s": 18.181,
+    "e": 18.401
+   },
+   {
+    "w": "semua",
+    "s": 18.459,
+    "e": 18.808
+   },
+   {
+    "w": "mahasiswa",
+    "s": 18.854,
+    "e": 19.342
+   },
+   {
+    "w": "tingkat",
+    "s": 19.388,
+    "e": 19.655
+   },
+   {
+    "w": "akhir",
+    "s": 19.713,
+    "e": 20.062
+   },
+   {
+    "w": "tanpa",
+    "s": 20.387,
+    "e": 20.758
+   },
+   {
+    "w": "menambah",
+    "s": 20.805,
+    "e": 21.246
+   },
+   {
+    "w": "beban",
+    "s": 21.304,
+    "e": 21.606
+   },
+   {
+    "w": "dosen.",
+    "s": 21.652,
+    "e": 23.034
+   }
+  ]
+ },
+ "tutup": {
+  "hash": "a42e6994758f",
+  "teks": "Sidangin. Lebih baik dipotong AI hari ini, daripada panik di depan dosen besok. Terima kasih.",
+  "durasi": 6.873,
+  "kata": [
+   {
+    "w": "Sidangin.",
+    "s": 0,
+    "e": 0.72
+   },
+   {
+    "w": "Lebih",
+    "s": 1.231,
+    "e": 1.474
+   },
+   {
+    "w": "baik",
+    "s": 1.509,
+    "e": 1.811
+   },
+   {
+    "w": "dipotong",
+    "s": 1.881,
+    "e": 2.31
+   },
+   {
+    "w": "AI",
+    "s": 2.38,
+    "e": 2.635
+   },
+   {
+    "w": "hari",
+    "s": 2.705,
+    "e": 2.926
+   },
+   {
+    "w": "ini,",
+    "s": 2.972,
+    "e": 3.344
+   },
+   {
+    "w": "daripada",
+    "s": 3.471,
+    "e": 3.901
+   },
+   {
+    "w": "panik",
+    "s": 3.959,
+    "e": 4.307
+   },
+   {
+    "w": "di",
+    "s": 4.377,
+    "e": 4.447
+   },
+   {
+    "w": "depan",
+    "s": 4.493,
+    "e": 4.737
+   },
+   {
+    "w": "dosen",
+    "s": 4.783,
+    "e": 5.074
+   },
+   {
+    "w": "besok.",
+    "s": 5.12,
+    "e": 5.596
+   },
+   {
+    "w": "Terima",
+    "s": 5.921,
+    "e": 6.188
+   },
+   {
+    "w": "kasih.",
+    "s": 6.235,
+    "e": 6.873
+   }
+  ]
+ }
+}

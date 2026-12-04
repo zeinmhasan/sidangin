@@ -110,7 +110,7 @@ function Focus({ parent, focus }: { parent: Session; focus: Session }) {
       <div aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(circle at 50% 38%, #2E3139 0%, #22252C 20%, #16181D 45%)" }} />
       {e.cut && <div key={e.flash} aria-hidden className="cut-flash pointer-events-none absolute inset-0" />}
       <header className="relative flex flex-wrap items-center gap-3.5 px-6 py-5 sm:px-10">
-        <Logo size={24} href={null} />
+        <Logo size={24} href={null} dark />
         <Pill tone="dark">LATIHAN FOKUS · 5 MENIT</Pill>
         <span className="flex-1" />
         <span className="flex gap-1.5" aria-label={`Pertanyaan ${qIndex} dari ${FOKUS.length}`}>
