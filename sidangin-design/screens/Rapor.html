@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rapor Sidang</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EFE6}
+a{color:#16181D}a:hover{color:#C8321E}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.note{font-family:'Instrument Serif',serif;font-style:italic;color:#C8321E;font-size:20px;line-height:1.2}
+.btn{font:500 15px Geist,sans-serif;border-radius:4px;padding:12px 20px;min-height:44px;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.arc{stroke-dasharray:503;stroke-dashoffset:503;animation:arc 1.4s cubic-bezier(.2,0,0,1) .2s forwards}@keyframes arc{to{stroke-dashoffset:171}}
+.grow{transform-origin:left;animation:grow 900ms cubic-bezier(.2,0,0,1) both}@keyframes grow{from{transform:scaleX(0)}}
+.in{animation:in 400ms cubic-bezier(.2,0,0,1) both}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.lbl{font:12px 'Geist Mono',monospace;letter-spacing:.1em;color:#5B5F68;margin:0}
+summary{cursor:pointer;list-style:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:171}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #16181D; background: #F3EFE6; min-height: 100vh; font-size: 16px; line-height: 1.5">
+  <header style="border-bottom: 1px solid #D9D2C3; padding: 0 40px; height: 64px; display: flex; align-items: center; gap: 24px">
+    <span class="serif" style="font-size: 28px">Sidangin</span>
+    <span style="flex: 1"></span>
+    <a href="Beranda.dc.html" aria-label="Tutup rapor" style="color: #5B5F68; display: flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+  </header>
+
+  <article style="max-width: 860px; margin: 0 auto; padding: 40px 24px 72px; box-sizing: border-box">
+    <div style="display: flex; justify-content: space-between; border-bottom: 2px solid #16181D; padding-bottom: 10px; flex-wrap: wrap; gap: 8px">
+      <p class="lbl">RAPOR SIDANG · NO. 04</p>
+      <p class="lbl">3 DES 2026 · KILLER · 20 MENIT</p>
+    </div>
+
+    <section style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; margin-top: 32px">
+      <div style="position: relative; width: 240px; height: 240px; flex: 0 0 auto">
+        <svg viewBox="0 0 200 200" width="240" height="240" role="img" aria-label="Skor 66 dari 100">
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#D9D2C3" stroke-width="10"/>
+          <circle class="arc" cx="100" cy="100" r="80" fill="none" stroke="#16181D" stroke-width="10" stroke-linecap="round" transform="rotate(-90 100 100)"/>
+        </svg>
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center">
+          <span class="serif" style="font-size: 96px; line-height: 0.9">66</span>
+          <span class="mono" style="font-size: 14px; color: #2F6B4F">▲ 8</span>
+        </div>
+      </div>
+      <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: grid; grid-template-columns: 150px 1fr 28px; gap: 12px; align-items: center"><span style="font-size: 14px">Ketepatan isi</span><span style="height: 10px; background: #E4DDCF; border-radius: 2px"><span class="grow" style="display: block; height: 100%; width: 80%; background: #16181D; border-radius: 2px"></span></span><span class="mono" style="font-size: 14px">4</span></div>
+        <div style="display: grid; grid-template-columns: 150px 1fr 28px; gap: 12px; align-items: center"><span style="font-size: 14px">Kelengkapan</span><span style="height: 10px; background: #E4DDCF; border-radius: 2px"><span class="grow" style="display: block; height: 100%; width: 60%; background: #16181D; border-radius: 2px; animation-delay: 80ms"></span></span><span class="mono" style="font-size: 14px">3</span></div>
+        <div style="display: grid; grid-template-columns: 150px 1fr 28px; gap: 12px; align-items: center"><span style="font-size: 14px">Argumentasi</span><span style="height: 10px; background: #E4DDCF; border-radius: 2px"><span class="grow" style="display: block; height: 100%; width: 60%; background: #16181D; border-radius: 2px; animation-delay: 160ms"></span></span><span class="mono" style="font-size: 14px">3</span></div>
+        <div style="display: grid; grid-template-columns: 150px 1fr 28px; gap: 12px; align-items: center"><span style="font-size: 14px">Struktur</span><span style="height: 10px; background: #E4DDCF; border-radius: 2px"><span class="grow" style="display: block; height: 100%; width: 80%; background: #16181D; border-radius: 2px; animation-delay: 240ms"></span></span><span class="mono" style="font-size: 14px">4</span></div>
+        <div style="display: grid; grid-template-columns: 150px 1fr 28px; gap: 12px; align-items: center"><span style="font-size: 14px; text-decoration: underline wavy #C8321E; text-underline-offset: 4px">Cara bicara</span><span style="height: 10px; background: #E4DDCF; border-radius: 2px"><span class="grow" style="display: block; height: 100%; width: 40%; background: #C8321E; border-radius: 2px; animation-delay: 320ms"></span></span><span class="mono" style="font-size: 14px; color: #C8321E">2</span></div>
+        <p class="note" style="margin: 6px 0 0; transform: rotate(-1.5deg)">Isi kuat. Yang menahan: cara bicara.</p>
+      </div>
+    </section>
+
+    <section style="margin-top: 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3">
+      <div class="in" style="padding: 24px 20px 24px 0">
+        <svg width="100%" height="60" viewBox="0 0 220 60" aria-hidden="true"><g fill="#E4DDCF"><rect x="0" y="34" width="14" height="26" rx="2"/><rect x="18" y="26" width="14" height="34" rx="2"/><rect x="36" y="38" width="14" height="22" rx="2"/></g><g fill="#C8321E"><rect x="54" y="14" width="14" height="46" rx="2"/><rect x="72" y="6" width="14" height="54" rx="2"/><rect x="90" y="20" width="14" height="40" rx="2"/></g><g fill="#E4DDCF"><rect x="108" y="30" width="14" height="30" rx="2"/><rect x="126" y="40" width="14" height="20" rx="2"/><rect x="144" y="28" width="14" height="32" rx="2"/><rect x="162" y="36" width="14" height="24" rx="2"/></g></svg>
+        <p style="margin: 10px 0 0"><span class="mono" style="font-size: 32px; color: #C8321E">9,2</span> <span style="font-size: 14px; color: #5B5F68">“eee”/menit</span></p>
+      </div>
+      <div class="in" style="padding: 24px 20px; border-left: 1px solid #D9D2C3; animation-delay: 100ms">
+        <svg width="100%" height="60" viewBox="0 0 220 60" aria-hidden="true"><rect x="0" y="26" width="220" height="8" rx="4" fill="#E4DDCF"/><rect x="60" y="26" width="70" height="8" fill="#2F6B4F" opacity="0.35"/><path d="M162 12 L162 48" stroke="#16181D" stroke-width="2.5"/><circle cx="162" cy="12" r="5" fill="#16181D"/><text x="95" y="56" text-anchor="middle" style="font: 10px 'Geist Mono', monospace" fill="#2F6B4F">ideal</text></svg>
+        <p style="margin: 10px 0 0"><span class="mono" style="font-size: 32px">172</span> <span style="font-size: 14px; color: #5B5F68">kata/menit</span></p>
+      </div>
+      <div class="in" style="padding: 24px 20px; border-left: 1px solid #D9D2C3; animation-delay: 200ms">
+        <svg width="100%" height="60" viewBox="0 0 220 60" aria-hidden="true"><g stroke="#B8B2A5" stroke-width="2"><path d="M0 18h90M0 30h120M0 42h70"/></g><path d="M0 30h150" stroke="#C8321E" stroke-width="3"/><g stroke="#B8B2A5" stroke-width="2"><path d="M110 18h80M140 42h70"/></g><path d="M70 42h60" stroke="#C8321E" stroke-width="3"/></svg>
+        <p style="margin: 10px 0 0"><span class="mono" style="font-size: 32px">2×</span> <span style="font-size: 14px; color: #5B5F68">dipotong</span></p>
+      </div>
+    </section>
+
+    <section style="margin-top: 48px">
+      <p class="lbl">PER PERTANYAAN</p>
+      <div style="margin-top: 10px; border-top: 1px solid #D9D2C3">
+        <details open style="border-bottom: 1px solid #D9D2C3; padding: 14px 0">
+          <summary style="display: flex; gap: 14px; align-items: center">
+            <span class="mono" style="font-size: 13px; width: 44px; height: 28px; display: inline-flex; align-items: center; justify-content: center; background: #C8321E; color: #F3EFE6; border-radius: 999px">2,4</span>
+            <span style="flex: 1; font-weight: 500">Kenapa sampelnya 30 orang?</span>
+            <span class="mono" style="font-size: 11px; letter-spacing: 0.08em; color: #C8321E">DIPOTONG</span>
+          </summary>
+          <ol style="margin: 14px 0 4px 58px; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+            <li>Sebut rumusnya (Slovin, e = 10%) <span class="mono" style="font-size: 12px; background: rgba(242,214,92,.45); padding: 0 4px">hlm. 42</span></li>
+            <li>Akui 30 itu batas minimum uji, bukan representasi <span class="mono" style="font-size: 12px; background: rgba(242,214,92,.45); padding: 0 4px">hlm. 42</span></li>
+            <li>Tunjuk keterbatasan di Bab V <span class="mono" style="font-size: 12px; background: rgba(242,214,92,.45); padding: 0 4px">hlm. 80</span></li>
+          </ol>
+        </details>
+        <details style="border-bottom: 1px solid #D9D2C3; padding: 14px 0">
+          <summary style="display: flex; gap: 14px; align-items: center">
+            <span class="mono" style="font-size: 13px; width: 44px; height: 28px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #16181D; border-radius: 999px">3,4</span>
+            <span style="flex: 1; font-weight: 500">Kenapa kualitas layanan tidak berpengaruh?</span>
+          </summary>
+        </details>
+        <details style="border-bottom: 1px solid #D9D2C3; padding: 14px 0">
+          <summary style="display: flex; gap: 14px; align-items: center">
+            <span class="mono" style="font-size: 13px; width: 44px; height: 28px; display: inline-flex; align-items: center; justify-content: center; background: #2F6B4F; color: #F3EFE6; border-radius: 999px">4,2</span>
+            <span style="flex: 1; font-weight: 500">Apa kontribusinya bagi pemilik kedai?</span>
+          </summary>
+        </details>
+      </div>
+    </section>
+
+    <section style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px">
+      <span style="display: inline-flex; gap: 6px; align-items: center; font-size: 14px; border: 1px solid #2F6B4F; color: #2F6B4F; padding: 6px 14px; border-radius: 999px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Pembuka 1:52</span>
+      <span style="display: inline-flex; gap: 6px; align-items: center; font-size: 14px; border: 1px solid #2F6B4F; color: #2F6B4F; padding: 6px 14px; border-radius: 999px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Data t = 3,12 tepat</span>
+      <span style="display: inline-flex; gap: 6px; align-items: center; font-size: 14px; border: 1px solid #2F6B4F; color: #2F6B4F; padding: 6px 14px; border-radius: 999px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Tenang setelah dipotong</span>
+    </section>
+
+    <section style="margin-top: 48px; background: #16181D; color: #F3EFE6; border-radius: 6px; padding: 32px 36px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+      <div style="flex: 1 1 300px">
+        <label for="tegang" style="font-size: 15px; color: #C9C5BC">Seberapa tegang sekarang?</label>
+        <div style="display: flex; align-items: center; gap: 14px; margin-top: 8px">
+          <input id="tegang" type="range" min="1" max="10" value="{{ tension }}" onInput="{{ setTension }}" style="flex: 1; accent-color: #F3EFE6; min-height: 44px">
+          <span class="serif" style="font-size: 48px; line-height: 1; width: 44px; text-align: right">{{ tension }}</span>
+        </div>
+        <p class="mono" style="margin: 0; font-size: 12px; color: #9A9EA8">tadi: 8</p>
+      </div>
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px">
+        <p class="serif" style="margin: 0; font-size: 30px">Sudah siap?</p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <a href="RuangSidang.dc.html" class="btn" style="background: #C8321E; color: #F3EFE6">Latihan fokus 5 menit</a>
+          <a href="Riwayat.dc.html" class="btn" style="border: 1px solid #F3EFE6; color: #F3EFE6">Siap</a>
+        </div>
+      </div>
+    </section>
+    <p style="margin: 16px 0 0; font-size: 12px; color: #5B5F68">Penilaian AI untuk latihan, bukan prediksi nilai sidang asli.</p>
+  </article>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tension: 5 }; }
+  renderVals() {
+    return { tension: this.state.tension, setTension: (e) => this.setState({ tension: Number(e.target.value) }) };
+  }
+}
+</script>
+</body>
+</html>

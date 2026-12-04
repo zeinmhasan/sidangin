@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Sidang dijeda</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#16181D}
+a{color:#F3EFE6}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.dim{transition:filter 600ms cubic-bezier(.2,0,0,1),opacity 600ms}
+.in{animation:in 350ms cubic-bezier(.2,0,0,1) both}@keyframes in{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.count{animation:count 1s cubic-bezier(.2,0,0,1) 3 both}@keyframes count{from{opacity:0;transform:scale(1.6)}30%{opacity:1;transform:scale(1)}to{opacity:0}}
+.n2{animation-delay:1s}.n3{animation-delay:2s}
+.breath{animation:breath 3s ease-in-out infinite}@keyframes breath{50%{opacity:.4}}
+.btn{font:500 16px Geist,sans-serif;border-radius:4px;padding:14px 26px;min-height:52px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;text-decoration:none;border:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #F3EFE6; background: #16181D; min-height: 100vh; position: relative; overflow: hidden; display: flex; flex-direction: column">
+  <div class="dim" style="position: absolute; inset: 0; filter: {{ stageFilter }}; opacity: {{ stageOp }}" aria-hidden="true">
+    <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 30%, #2E3139 0%, #16181D 42%)"></div>
+    <div style="position: absolute; left: 50%; top: 90px; transform: translateX(-50%); width: 1000px; max-width: 92%">
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end">
+        <div style="display: flex; justify-content: center"><svg viewBox="0 0 200 230" width="190" height="218"><path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#2E3A4F"/><path d="M82 162 L100 198 L118 162 Z" fill="#F3EFE6"/><rect x="88" y="130" width="24" height="34" rx="8" fill="#A86F48"/><ellipse cx="100" cy="98" rx="42" ry="50" fill="#C68B5E"/><path d="M58 94 C56 62 74 46 100 46 C126 46 144 62 142 94 C140 78 132 70 122 70 C112 64 88 64 78 70 C68 70 60 78 58 94 Z" fill="#C9CCD1"/><ellipse cx="86" cy="98" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="114" cy="98" rx="4" ry="4.5" fill="#16181D"/><g fill="none" stroke="#16181D" stroke-width="2"><rect x="72" y="88" width="27" height="20" rx="6"/><rect x="101" y="88" width="27" height="20" rx="6"/></g><path d="M84 124 q16 -9 32 0 q-16 5 -32 0Z" fill="#9A9EA8"/></svg></div>
+        <div style="display: flex; justify-content: center"><svg viewBox="0 0 200 230" width="190" height="218"><path d="M18 230 C22 180 60 164 100 164 C140 164 178 180 182 230 Z" fill="#1F2B26"/><path d="M42 122 C36 60 64 34 100 34 C136 34 164 60 158 122 C160 166 140 186 100 190 C60 186 40 166 42 122Z" fill="#7A4A3A"/><ellipse cx="100" cy="104" rx="34" ry="42" fill="#D9A27A"/><path d="M64 94 C66 66 82 56 100 56 C118 56 134 66 136 94 C128 76 116 70 100 70 C84 70 72 76 64 94Z" fill="#5E3A2E"/><ellipse cx="88" cy="102" rx="3.6" ry="4" fill="#16181D"/><ellipse cx="112" cy="102" rx="3.6" ry="4" fill="#16181D"/><g fill="none" stroke="#16181D" stroke-width="1.8"><rect x="76" y="95" width="24" height="15" rx="2"/><rect x="100" y="95" width="24" height="15" rx="2"/></g></svg></div>
+        <div style="display: flex; justify-content: center"><svg viewBox="0 0 200 230" width="190" height="218"><path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#8A6A3F"/><rect x="88" y="128" width="24" height="34" rx="8" fill="#93603E"/><ellipse cx="100" cy="100" rx="40" ry="48" fill="#A86F48"/><g fill="#1E1A17"><circle cx="70" cy="70" r="14"/><circle cx="88" cy="56" r="15"/><circle cx="110" cy="54" r="15"/><circle cx="130" cy="66" r="14"/></g><path d="M62 108 C64 140 80 150 100 150 C120 150 136 140 138 108 C134 128 120 136 100 136 C80 136 66 128 62 108Z" fill="#2B2420"/><ellipse cx="87" cy="100" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="113" cy="100" rx="4" ry="4.5" fill="#16181D"/></svg></div>
+      </div>
+      <div style="height: 56px; background: #262931; border-top: 2px solid #3A3D46"></div>
+    </div>
+  </div>
+
+  <header style="position: relative; display: flex; align-items: center; gap: 14px; padding: 20px 40px">
+    <span class="serif" style="font-size: 24px">Sidangin</span>
+    <span style="flex: 1"></span>
+    <span class="mono breath" style="font-size: 30px; color: #9A9EA8">11:44</span>
+  </header>
+
+  <main style="position: relative; flex: 1; display: flex; align-items: flex-end; justify-content: center; padding: 0 24px 64px">
+    <sc-if value="{{ paused }}" hint-placeholder-val="{{ true }}">
+      <div class="in" style="width: 100%; max-width: 560px; background: #F3EFE6; color: #16181D; border-radius: 6px; padding: 36px 40px; text-align: center">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8v8M14 8v8"/></svg>
+        <h1 class="serif" style="margin: 10px 0 0; font-size: 48px; line-height: 1">Sidang dijeda.</h1>
+        <p style="margin: 10px 0 0; color: #5B5F68">Tarik napas dulu. Penguji menunggu.</p>
+        <div style="display: flex; justify-content: center; gap: 28px; margin-top: 22px; padding: 14px 0; border-top: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; flex-wrap: wrap">
+          <span class="mono" style="font-size: 13px">GILIRAN 9 / ±14</span>
+          <span class="mono" style="font-size: 13px">SISA 11:44</span>
+          <span class="mono" style="font-size: 13px; color: #2F6B4F; display: inline-flex; gap: 6px; align-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>TERSIMPAN</span>
+        </div>
+        <div style="display: flex; gap: 10px; justify-content: center; margin-top: 24px; flex-wrap: wrap">
+          <button type="button" class="btn" onClick="{{ resume }}" style="background: #C8321E; color: #F3EFE6"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>Lanjutkan</button>
+          <a href="Beranda.dc.html" class="btn" style="border: 1px solid #16181D; color: #16181D">Lanjut nanti</a>
+        </div>
+        <p style="margin: 16px 0 0; font-size: 13px; color: #5B5F68">Bisa dilanjutkan dari Beranda, bahkan setelah halaman ditutup.</p>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{ resuming }}" hint-placeholder-val="{{ false }}">
+      <div class="in" style="text-align: center; padding-bottom: 40px">
+        <p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.1em; color: #9A9EA8">MELANJUTKAN DARI GILIRAN 9</p>
+        <div style="position: relative; height: 150px; margin-top: 10px" aria-live="polite">
+          <span class="serif count" style="position: absolute; left: 50%; margin-left: -40px; width: 80px; font-size: 140px; line-height: 1">3</span>
+          <span class="serif count n2" style="position: absolute; left: 50%; margin-left: -40px; width: 80px; font-size: 140px; line-height: 1">2</span>
+          <span class="serif count n3" style="position: absolute; left: 50%; margin-left: -40px; width: 80px; font-size: 140px; line-height: 1">1</span>
+        </div>
+        <p class="serif" style="margin: 0; font-size: 30px; max-width: 640px">“Kita ulang pertanyaan terakhir: rumus apa yang saudara pakai?”</p>
+        <button type="button" class="btn" onClick="{{ pause }}" style="margin-top: 20px; background: transparent; color: #9A9EA8; border: 1px solid #3A3D46">Lihat layar jeda lagi</button>
+      </div>
+    </sc-if>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { paused: true }; }
+  renderVals() {
+    const p = this.state.paused;
+    return {
+      paused: p, resuming: !p,
+      stageFilter: p ? 'grayscale(1) blur(3px)' : 'none', stageOp: p ? 0.35 : 1,
+      resume: () => this.setState({ paused: false }), pause: () => this.setState({ paused: true })
+    };
+  }
+}
+</script>
+</body>
+</html>

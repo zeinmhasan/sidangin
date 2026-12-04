@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pilih skripsi</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EFE6}
+a{color:#16181D}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.card{border-radius:6px;padding:28px;cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:16px;transition:transform 200ms cubic-bezier(.2,0,0,1),border-color 200ms,background 200ms;min-height:420px;box-sizing:border-box}
+.card:hover{transform:translateY(-3px)}
+.flow{stroke-dasharray:2 10;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+.float{animation:float 2.4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-8px)}}
+.btn{font:500 16px Geist,sans-serif;border-radius:4px;padding:14px 26px;min-height:52px;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #16181D; background: #F3EFE6; min-height: 100vh">
+  <header style="border-bottom: 1px solid #D9D2C3; padding: 0 40px; height: 64px; display: flex; align-items: center; gap: 24px">
+    <span class="serif" style="font-size: 28px">Sidangin</span><span style="flex: 1"></span>
+    <a href="Beranda.dc.html" style="font-size: 14px; color: #5B5F68">Batal</a>
+  </header>
+
+  <main style="max-width: 1040px; margin: 0 auto; padding: 56px 24px 64px; box-sizing: border-box">
+    <h1 class="serif" style="margin: 0; font-size: 56px; line-height: 1">Sidang pakai skripsi yang mana?</h1>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 24px; margin-top: 36px" role="radiogroup" aria-label="Pilihan skripsi">
+      <button type="button" class="card" role="radio" aria-checked="{{ isOld }}" onClick="{{ pickOld }}" style="background: {{ oldBg }}; border: 2px solid {{ oldLine }}">
+        <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+          <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; color: #5B5F68">PAKAI YANG LAMA</span>
+          <span style="width: 22px; height: 22px; border-radius: 999px; border: 2px solid #16181D; display: flex; align-items: center; justify-content: center"><span style="width: 10px; height: 10px; border-radius: 999px; background: {{ oldDot }}"></span></span>
+        </div>
+        <div style="position: relative; width: 100%; aspect-ratio: 1440 / 820; background: #EDE7DA; border: 1px solid #D9D2C3; border-radius: 4px; overflow: hidden">
+          <svg viewBox="0 0 1440 820" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+            <g fill="#F7F3EA" stroke="#B8B2A5" stroke-width="4"><path d="M100 250 C120 180 250 170 290 230 C330 290 300 380 220 400 C140 420 80 330 100 250Z"/><path d="M330 470 C350 390 480 380 560 410 C650 445 640 560 590 620 C530 680 400 670 350 610 C310 565 315 520 330 470Z"/><path d="M640 250 C650 170 760 140 840 170 C910 200 900 300 870 350 C830 410 700 400 660 350 C640 320 635 290 640 250Z"/><path d="M900 520 C910 450 1010 430 1090 460 C1160 490 1150 580 1110 620 C1060 660 950 650 915 600 C895 570 895 545 900 520Z"/><path d="M1150 250 C1160 180 1260 150 1330 190 C1390 225 1380 310 1330 345 C1280 380 1180 360 1160 310 C1150 290 1148 270 1150 250Z"/></g>
+            <path class="flow" d="M195 300 C300 420 360 520 480 525 C600 530 640 290 765 280 C890 270 900 545 1025 545 C1150 545 1150 270 1265 265" fill="none" stroke="#16181D" stroke-width="6"/>
+            <g><circle cx="740" cy="240" r="22" fill="#C8321E"/><circle cx="725" cy="110" r="22" fill="#C8321E"/><circle cx="830" cy="320" r="22" fill="#B8860B"/><circle cx="470" cy="550" r="22" fill="#B8860B"/><circle cx="205" cy="320" r="22" fill="#8A8D94"/></g>
+          </svg>
+        </div>
+        <p class="serif" style="margin: 0; font-size: 22px; line-height: 1.25">Kualitas Layanan, Harga, dan Kepuasan Pelanggan Kedai Kopi Bandung</p>
+        <p class="mono" style="margin: 0; font-size: 12px; color: #5B5F68">96 HLM · 5 TITIK RAWAN · 4 SESI · 2 DES 2026</p>
+      </button>
+
+      <button type="button" class="card" role="radio" aria-checked="{{ isNew }}" onClick="{{ pickNew }}" style="background: {{ newBg }}; border: 2px dashed {{ newLine }}">
+        <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+          <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; color: #5B5F68">UNGGAH BARU</span>
+          <span style="width: 22px; height: 22px; border-radius: 999px; border: 2px solid #16181D; display: flex; align-items: center; justify-content: center"><span style="width: 10px; height: 10px; border-radius: 999px; background: {{ newDot }}"></span></span>
+        </div>
+        <div style="flex: 1; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center">
+          <svg class="float" width="96" height="110" viewBox="0 0 72 84" aria-hidden="true"><rect x="10" y="8" width="56" height="72" rx="2" fill="#E9E3D6" stroke="#D9D2C3"/><rect x="4" y="2" width="56" height="72" rx="2" fill="#FBF9F4" stroke="#B8B2A5"/><path d="M32 52 V24 M22 34 l10 -10 l10 10" fill="none" stroke="#C8321E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <p class="serif" style="margin: 0; font-size: 30px; line-height: 1.15">Revisi terbaru?<br>Taruh PDF-nya di sini.</p>
+          <p class="mono" style="margin: 0; font-size: 12px; color: #5B5F68">PDF · MAKS 25 MB · 300 HLM</p>
+        </div>
+      </button>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 20px; margin-top: 28px; flex-wrap: wrap">
+      <p style="margin: 0; font-size: 14px; color: #5B5F68; flex: 1 1 400px">{{ hint }}</p>
+      <a href="{{ next }}" class="btn" style="background: #C8321E; color: #F3EFE6">{{ cta }}
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { pick: 'old' }; }
+  renderVals() {
+    const o = this.state.pick === 'old';
+    return {
+      isOld: o, isNew: !o,
+      oldBg: o ? '#FBF9F4' : 'transparent', oldLine: o ? '#16181D' : '#D9D2C3', oldDot: o ? '#16181D' : 'transparent',
+      newBg: !o ? '#FBF9F4' : 'transparent', newLine: !o ? '#16181D' : '#B8B2A5', newDot: !o ? '#16181D' : 'transparent',
+      hint: o ? 'Peta Rawan dan riwayat sesi tetap dipakai.' : 'Skripsi lama tetap tersimpan. Peta Rawan baru dibuat dari revisimu.',
+      cta: o ? 'Lanjut ke Atur Sidang' : 'Pilih file PDF', next: o ? 'AturSidang.dc.html' : 'Unggah.dc.html',
+      pickOld: () => this.setState({ pick: 'old' }), pickNew: () => this.setState({ pick: 'new' })
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Putar ulang sidang</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#16181D}
+a{color:#F3EFE6}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.seg{border:none;padding:0;cursor:pointer;border-radius:2px;transition:opacity 200ms}
+.seg:hover{opacity:.8}
+.in{animation:in 300ms cubic-bezier(.2,0,0,1) both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #F3EFE6; background: #16181D; min-height: 100vh; display: flex; flex-direction: column">
+  <header style="display: flex; align-items: center; gap: 14px; padding: 20px 40px; border-bottom: 1px solid #2A2D35; flex-wrap: wrap">
+    <span class="serif" style="font-size: 24px">Sidangin</span>
+    <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; border: 1px solid #3A3D46; color: #C9C5BC; padding: 2px 10px; border-radius: 999px">PUTAR ULANG · SESI 04</span>
+    <span style="flex: 1"></span>
+    <a href="Rapor.dc.html" style="font-size: 14px; color: #C9C5BC">Kembali ke rapor</a>
+  </header>
+
+  <main style="flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 48px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+    <section class="in" style="text-align: center; min-height: 180px" aria-live="polite">
+      <p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.1em; color: {{ cur.tone }}">{{ cur.who }} · {{ cur.at }}</p>
+      <p class="serif" style="margin: 12px auto 0; font-size: 40px; line-height: 1.25; max-width: 860px">{{ cur.text }}</p>
+      <sc-if value="{{ cur.cut }}" hint-placeholder-val="{{ false }}">
+        <span class="mono" style="display: inline-block; margin-top: 14px; font-size: 12px; letter-spacing: 0.1em; background: #C8321E; padding: 3px 10px; border-radius: 2px">DIPOTONG · 7× “eee”</span>
+      </sc-if>
+    </section>
+
+    <section>
+      <div style="display: flex; gap: 20px; font-size: 13px; color: #9A9EA8; flex-wrap: wrap; margin-bottom: 14px">
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="width: 12px; height: 12px; border-radius: 2px; background: #6E727C"></span>Ketua</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="width: 12px; height: 12px; border-radius: 2px; background: #9A9EA8"></span>Metodologi</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="width: 12px; height: 12px; border-radius: 2px; background: #C9C5BC"></span>Substansi</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="width: 12px; height: 12px; border-radius: 2px; background: #F3EFE6"></span>Kamu</span>
+        <span style="display: inline-flex; gap: 6px; align-items: center"><span style="width: 3px; height: 14px; background: #C8321E"></span>dipotong</span>
+      </div>
+      <div style="position: relative; display: flex; gap: 3px; align-items: center; height: 96px">
+        <sc-for list="{{ segs }}" as="s" hint-placeholder-count="14">
+          <button type="button" class="seg" onClick="{{ s.pick }}" aria-label="{{ s.aria }}" style="flex: {{ s.w }}; height: {{ s.h }}px; background: {{ s.c }}; outline: {{ s.ring }}; outline-offset: 3px"></button>
+        </sc-for>
+        <span style="position: absolute; left: 63%; top: -6px; bottom: -6px; width: 3px; background: #C8321E" aria-hidden="true"></span>
+        <span style="position: absolute; left: 86%; top: -6px; bottom: -6px; width: 3px; background: #C8321E" aria-hidden="true"></span>
+      </div>
+      <div class="mono" style="display: flex; justify-content: space-between; font-size: 12px; color: #6E727C; margin-top: 10px"><span>00:00</span><span>05:00</span><span>10:00</span><span>15:00</span><span>20:00</span></div>
+    </section>
+
+    <section style="display: flex; justify-content: center; align-items: center; gap: 20px">
+      <button type="button" onClick="{{ prev }}" aria-label="Giliran sebelumnya" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid #3A3D46; background: transparent; color: #F3EFE6; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 6L9 12l9 6zM6 6v12"/></svg></button>
+      <button type="button" aria-label="Putar" style="width: 72px; height: 72px; border-radius: 999px; border: none; background: #F3EFE6; color: #16181D; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg></button>
+      <button type="button" onClick="{{ next }}" aria-label="Giliran berikutnya" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid #3A3D46; background: transparent; color: #F3EFE6; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l9 6-9 6zM18 6v12"/></svg></button>
+      <span class="mono" style="font-size: 14px; color: #9A9EA8; margin-left: 8px">1×</span>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 9 }; }
+  renderVals() {
+    const C = { k: ['#6E727C', 'KETUA', '#9A9EA8'], m: ['#9A9EA8', 'PENGUJI METODOLOGI', '#C9C5BC'], s: ['#C9C5BC', 'PENGUJI SUBSTANSI', '#C9C5BC'], u: ['#F3EFE6', 'KAMU', '#F07A66'] };
+    const T = [
+      ['k', 3, '00:00', 'Selamat pagi. Silakan paparkan penelitian saudara dalam dua menit.'],
+      ['u', 9, '00:20', 'Penelitian saya membahas pengaruh kualitas layanan dan harga…'],
+      ['k', 2, '02:15', 'Baik. Silakan, Bu.'],
+      ['m', 3, '02:22', 'Kenapa memilih regresi linier berganda?'],
+      ['u', 6, '02:40', 'Karena ada dua variabel bebas dan satu variabel terikat…'],
+      ['s', 3, '04:05', 'Teori SERVQUAL punya lima dimensi. Kenapa tidak dibahas satu per satu?'],
+      ['u', 8, '04:30', 'Saya menggabungkannya menjadi satu skor kualitas layanan…'],
+      ['k', 2, '06:40', 'Silakan, Bu, dari sisi metodologi.'],
+      ['m', 2, '08:10', 'Sampelnya 30 dari 1.200 orang. Kenapa 30?'],
+      ['u', 5, '08:14', 'Eee… jadi waktu itu, eee, saya ikut saran kakak tingkat, emm…', true],
+      ['m', 2, '09:48', 'Sebentar, saya potong. Intinya: rumus apa?'],
+      ['u', 7, '09:55', 'Saya tidak memakai rumus. Itu keterbatasan penelitian saya.'],
+      ['s', 3, '12:30', 'Apa kontribusi penelitian ini bagi pemilik kedai?'],
+      ['u', 6, '13:00', 'Pemilik kedai bisa fokus menjaga harga…']
+    ];
+    const i = this.state.i;
+    const segs = T.map((t, j) => ({ w: t[1], h: t[0] === 'u' ? 40 + ((j * 23) % 50) : 28, c: C[t[0]][0], ring: j === i ? '2px solid #F3EFE6' : 'none', aria: C[t[0]][1] + ' ' + t[2], pick: () => this.setState({ i: j }) }));
+    const t = T[i];
+    return {
+      segs, cur: { who: C[t[0]][1], tone: C[t[0]][2], at: t[2], text: t[3], cut: !!t[4] },
+      prev: () => this.setState({ i: Math.max(0, i - 1) }), next: () => this.setState({ i: Math.min(T.length - 1, i + 1) })
+    };
+  }
+}
+</script>
+</body>
+</html>

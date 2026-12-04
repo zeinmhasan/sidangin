@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ruang Sidang</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#16181D}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.talk{transform-box:fill-box;transform-origin:center;animation:talk 220ms ease-in-out infinite alternate}
+@keyframes talk{from{transform:scaleY(.5)}to{transform:scaleY(2.6)}}
+.breathe{transform-origin:50% 100%;animation:br 4s ease-in-out infinite}@keyframes br{50%{transform:translateY(3px)}}
+.lean{transform-origin:50% 100%;animation:lean 350ms cubic-bezier(.2,0,0,1) forwards}@keyframes lean{to{transform:scale(1.08) translateY(-8px)}}
+.ring{animation:ring 1.4s ease-out infinite}@keyframes ring{from{transform:scale(.85);opacity:.7}to{transform:scale(1.35);opacity:0}}
+.bar{transform-origin:center;animation:wv 700ms ease-in-out infinite alternate}@keyframes wv{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.slash{transform-origin:left;animation:slash 250ms cubic-bezier(.2,0,0,1) forwards}@keyframes slash{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.flash{animation:flash 1.2s ease-out forwards}@keyframes flash{0%{opacity:0}15%{opacity:1}100%{opacity:.35}}
+.in{animation:in 250ms cubic-bezier(.2,0,0,1)}@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.pop{animation:pop 300ms cubic-bezier(.2,0,0,1)}@keyframes pop{from{transform:scale(.6);opacity:0}}
+.av{transition:opacity 250ms cubic-bezier(.2,0,0,1),filter 250ms}
+.scene{font:500 12px 'Geist Mono',monospace;min-width:44px;min-height:32px;border-radius:4px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #F3EFE6; background: #16181D; min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <div style="position: absolute; inset: 0; background: radial-gradient(circle at {{ spot }}, #2E3139 0%, #22252C 18%, #16181D 42%); transition: background 300ms" aria-hidden="true"></div>
+  <sc-if value="{{ isCut }}" hint-placeholder-val="{{ false }}">
+    <div class="flash" style="position: absolute; inset: 0; box-shadow: inset 0 0 180px 20px rgba(200,50,30,0.55); pointer-events: none" aria-hidden="true"></div>
+  </sc-if>
+
+  <header style="position: relative; display: flex; align-items: center; gap: 14px; padding: 20px 40px">
+    <span class="serif" style="font-size: 24px">Sidangin</span>
+    <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; border: 1px solid #C8321E; color: #F07A66; padding: 2px 10px; border-radius: 999px">KILLER</span>
+    <span style="flex: 1"></span>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9A9EA8" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>
+    <span class="mono" style="font-size: 30px; font-weight: 500">11:44</span>
+  </header>
+
+  <section style="position: relative; max-width: 1120px; width: 100%; margin: 8px auto 0; padding: 0 24px; box-sizing: border-box">
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; height: 250px">
+      <div class="av" style="position: relative; display: flex; justify-content: center; opacity: {{ k.op }}">
+        <svg class="{{ k.body }}" viewBox="0 0 200 230" width="200" height="230" role="img" aria-label="Ketua Sidang">
+          <path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#2E3A4F"/>
+          <path d="M82 162 L100 198 L118 162 Z" fill="#F3EFE6"/><path d="M97 172 L103 172 L106 206 L100 213 L94 206 Z" fill="#5B5F68"/>
+          <rect x="88" y="130" width="24" height="34" rx="8" fill="#A86F48"/>
+          <ellipse cx="58" cy="102" rx="7" ry="11" fill="#A86F48"/><ellipse cx="142" cy="102" rx="7" ry="11" fill="#A86F48"/>
+          <ellipse cx="100" cy="98" rx="42" ry="50" fill="#C68B5E"/>
+          <path d="M58 94 C56 62 74 46 100 46 C126 46 144 62 142 94 C140 78 132 70 122 70 C112 64 88 64 78 70 C68 70 60 78 58 94 Z" fill="#C9CCD1"/>
+          <path d="M74 84 q11 -6 22 0 M104 84 q11 -6 22 0" stroke="#8A8D94" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <g class="blink"><ellipse cx="86" cy="98" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="114" cy="98" rx="4" ry="4.5" fill="#16181D"/></g>
+          <g fill="none" stroke="#16181D" stroke-width="2"><rect x="72" y="88" width="27" height="20" rx="6"/><rect x="101" y="88" width="27" height="20" rx="6"/></g>
+          <path d="M100 102 q-5 13 2 15" stroke="#9A6440" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M84 124 q16 -9 32 0 q-16 5 -32 0Z" fill="#9A9EA8"/>
+          <ellipse class="{{ k.mouth }}" cx="100" cy="133" rx="8" ry="2.5" fill="#5A2A1E"/>
+        </svg>
+      </div>
+      <div class="av" style="position: relative; display: flex; justify-content: center; opacity: {{ m.op }}">
+        <sc-if value="{{ m.on }}" hint-placeholder-val="{{ true }}">
+          <span class="ring" style="position: absolute; left: 50%; top: 18px; width: 170px; height: 170px; margin-left: -85px; border-radius: 999px; border: 2px solid #F3EFE6" aria-hidden="true"></span>
+        </sc-if>
+        <svg class="{{ m.body }}" viewBox="0 0 200 230" width="200" height="230" role="img" aria-label="Penguji Metodologi">
+          <path d="M18 230 C22 180 60 164 100 164 C140 164 178 180 182 230 Z" fill="#1F2B26"/>
+          <path d="M42 122 C36 60 64 34 100 34 C136 34 164 60 158 122 C160 166 140 186 100 190 C60 186 40 166 42 122Z" fill="#7A4A3A"/>
+          <ellipse cx="100" cy="104" rx="34" ry="42" fill="#D9A27A"/>
+          <path d="M64 94 C66 66 82 56 100 56 C118 56 134 66 136 94 C128 76 116 70 100 70 C84 70 72 76 64 94Z" fill="#5E3A2E"/>
+          <path d="M78 92 l18 -4 M104 88 l18 4" stroke="#3A2A22" stroke-width="3.5" stroke-linecap="round"/>
+          <g class="blink"><ellipse cx="88" cy="102" rx="3.6" ry="4" fill="#16181D"/><ellipse cx="112" cy="102" rx="3.6" ry="4" fill="#16181D"/></g>
+          <g fill="none" stroke="#16181D" stroke-width="1.8"><rect x="76" y="95" width="24" height="15" rx="2"/><rect x="100" y="95" width="24" height="15" rx="2"/></g>
+          <path d="M100 106 q-4 11 2 13" stroke="#B07A52" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse class="{{ m.mouth }}" cx="100" cy="128" rx="7" ry="2.4" fill="#9A3A2E"/>
+        </svg>
+      </div>
+      <div class="av" style="position: relative; display: flex; justify-content: center; opacity: {{ s.op }}">
+        <svg class="{{ s.body }}" viewBox="0 0 200 230" width="200" height="230" role="img" aria-label="Penguji Substansi">
+          <path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#8A6A3F"/>
+          <path d="M84 160 L100 190 L116 160 Z" fill="#E9E3D6"/>
+          <rect x="88" y="128" width="24" height="34" rx="8" fill="#93603E"/>
+          <ellipse cx="60" cy="102" rx="7" ry="11" fill="#93603E"/><ellipse cx="140" cy="102" rx="7" ry="11" fill="#93603E"/>
+          <ellipse cx="100" cy="100" rx="40" ry="48" fill="#A86F48"/>
+          <g fill="#1E1A17"><circle cx="70" cy="70" r="14"/><circle cx="88" cy="56" r="15"/><circle cx="110" cy="54" r="15"/><circle cx="130" cy="66" r="14"/><circle cx="62" cy="88" r="9"/><circle cx="139" cy="86" r="9"/></g>
+          <path d="M62 108 C64 140 80 150 100 150 C120 150 136 140 138 108 C134 128 120 136 100 136 C80 136 66 128 62 108Z" fill="#2B2420"/>
+          <path d="M78 88 q10 -5 18 0 M104 88 q10 -5 18 0" stroke="#1E1A17" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <g class="blink"><ellipse cx="87" cy="100" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="113" cy="100" rx="4" ry="4.5" fill="#16181D"/></g>
+          <path d="M100 104 q-5 12 2 14" stroke="#7E5033" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse class="{{ s.mouth }}" cx="100" cy="128" rx="8" ry="2.5" fill="#5A2A1E"/>
+        </svg>
+      </div>
+    </div>
+    <div style="background: #262931; border-top: 2px solid #3A3D46; height: 64px; border-radius: 2px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; justify-items: center">
+      <span class="serif" style="font-size: 20px; padding: 4px 18px; border-radius: 2px; border: 1px solid #3A3D46; background: {{ k.plate }}; color: {{ k.plateFg }}">Ketua Sidang</span>
+      <span class="serif" style="font-size: 20px; padding: 4px 18px; border-radius: 2px; border: 1px solid #3A3D46; background: {{ m.plate }}; color: {{ m.plateFg }}; transition: background 200ms">Penguji Metodologi</span>
+      <span class="serif" style="font-size: 20px; padding: 4px 18px; border-radius: 2px; border: 1px solid #3A3D46; background: {{ s.plate }}; color: {{ s.plateFg }}">Penguji Substansi</span>
+    </div>
+  </section>
+
+  <section style="position: relative; flex: 1; max-width: 820px; width: 100%; margin: 0 auto; padding: 28px 24px 0; box-sizing: border-box; text-align: center; min-height: 150px">
+    <sc-if value="{{ examinerTalking }}" hint-placeholder-val="{{ true }}">
+      <div class="in">
+        <p class="serif" style="margin: 0; font-size: 38px; line-height: 1.25">{{ line }}</p>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isAnswer }}" hint-placeholder-val="{{ false }}">
+      <p class="in" style="margin: 18px 0 0; font-size: 15px; color: #9A9EA8">Penguji Metodologi menunggu jawabanmu</p>
+    </sc-if>
+  </section>
+
+  <section style="position: relative; max-width: 760px; width: 100%; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+    <div style="display: flex; align-items: center; gap: 16px; justify-content: center">
+      <span class="mono" style="font-size: 12px; letter-spacing: 0.1em; color: #9A9EA8">KAMU</span>
+      <div style="display: flex; align-items: center; gap: 3px; height: 48px" aria-hidden="true">
+        <sc-for list="{{ bars }}" as="b" hint-placeholder-count="36">
+          <span class="{{ barClass }}" style="width: 3px; height: {{ b.h }}px; border-radius: 2px; background: {{ barColor }}; animation-delay: {{ b.d }}"></span>
+        </sc-for>
+      </div>
+      <sc-if value="{{ showFiller }}" hint-placeholder-val="{{ true }}">
+        <span class="mono pop" style="font-size: 13px; color: #F3EFE6; background: #C8321E; padding: 2px 10px; border-radius: 999px">eee ×7</span>
+      </sc-if>
+    </div>
+    <div style="position: relative; min-height: 56px; margin-top: 8px; text-align: center">
+      <sc-if value="{{ showStudent }}" hint-placeholder-val="{{ true }}">
+        <p class="in" style="margin: 0; font-size: 18px; line-height: 1.5; color: {{ studentColor }}">Eee… jadi waktu itu, eee, saya ikut saran kakak tingkat, emm, katanya minimal tiga puluh, lalu eee…</p>
+      </sc-if>
+      <sc-if value="{{ isCut }}" hint-placeholder-val="{{ false }}">
+        <div style="position: absolute; left: -24px; right: -24px; top: 24px; display: flex; align-items: center" role="img" aria-label="Jawaban dipotong pada 1 menit 34 detik">
+          <span class="slash" style="flex: 1; height: 3px; background: #C8321E"></span>
+          <span class="mono pop" style="margin-left: 8px; font-size: 12px; letter-spacing: 0.1em; background: #C8321E; padding: 3px 10px; border-radius: 2px; white-space: nowrap">DIPOTONG · 1:34</span>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <footer style="position: relative; padding: 16px 40px 28px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px">
+    <div style="display: flex; gap: 6px; align-items: center">
+      <span class="mono" style="font-size: 11px; color: #6E727C; margin-right: 4px">ADEGAN</span>
+      <button type="button" class="scene" onClick="{{ go0 }}" style="background: {{ sb0 }}; color: {{ sf0 }}; border: 1px solid #3A3D46">Tanya</button>
+      <button type="button" class="scene" onClick="{{ go1 }}" style="background: {{ sb1 }}; color: {{ sf1 }}; border: 1px solid #3A3D46">Jawab</button>
+      <button type="button" class="scene" onClick="{{ go2 }}" style="background: {{ sb2 }}; color: {{ sf2 }}; border: 1px solid #3A3D46">Potong</button>
+    </div>
+    <div style="position: relative; width: 88px; height: 88px">
+      <sc-if value="{{ isAnswer }}" hint-placeholder-val="{{ false }}">
+        <span class="ring" style="position: absolute; inset: 0; border-radius: 999px; border: 2px solid #F3EFE6" aria-hidden="true"></span>
+      </sc-if>
+      <button type="button" aria-label="Tahan Spasi untuk bicara" style="position: absolute; inset: 0; border-radius: 999px; border: none; background: #F3EFE6; color: #16181D; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+      </button>
+    </div>
+    <div style="display: flex; gap: 8px; justify-content: flex-end">
+      <button type="button" aria-label="Jeda" style="width: 48px; height: 48px; border-radius: 999px; background: transparent; border: 1px solid #3A3D46; color: #F3EFE6; display: flex; align-items: center; justify-content: center; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+      </button>
+      <a href="Rapor.dc.html" aria-label="Akhiri sidang" style="width: 48px; height: 48px; border-radius: 999px; border: 1px solid #5A2A22; color: #F07A66; display: flex; align-items: center; justify-content: center">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+      </a>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"autoplay":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { phase: 0 }; }
+  componentDidMount() {
+    this.t = setInterval(() => { if (this.props.autoplay ?? true) this.setState({ phase: (this.state.phase + 1) % 3 }); }, 4200);
+  }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    const ph = this.state.phase;
+    const talkingM = ph !== 1;
+    const dim = (on) => (on ? 1 : 0.4);
+    const ex = (on, talk, lean) => ({ on, op: dim(on), body: lean ? 'lean' : 'breathe', mouth: talk ? 'talk' : '', plate: on ? '#F3EFE6' : 'transparent', plateFg: on ? '#16181D' : '#9A9EA8' });
+    const heights = [10,18,26,14,32,22,40,18,28,12,36,24,16,30,20,44,26,14,34,18,24,38,12,28,20,32,16,26,40,14,22,30,18,12,24,16];
+    const bars = heights.map((h, i) => ({ h: ph === 1 ? h : ph === 2 ? Math.max(4, h / 4) : 4, d: (-(i * 97) % 700) + 'ms' }));
+    const btn = (i) => (ph === i ? '#F3EFE6' : 'transparent');
+    const fg = (i) => (ph === i ? '#16181D' : '#9A9EA8');
+    return {
+      k: ex(false, false, false), s: ex(false, false, false),
+      m: { ...ex(talkingM || ph === 1, talkingM, ph === 2), op: ph === 1 ? 0.75 : 1 },
+      spot: ph === 1 ? '50% 88%' : '50% 30%',
+      examinerTalking: talkingM, isAnswer: ph === 1, isCut: ph === 2,
+      line: ph === 0 ? 'Sampelnya 30 dari 1.200 orang. Kenapa 30?' : 'Sebentar, saya potong. Intinya: rumus apa yang dipakai?',
+      bars, barClass: ph === 1 ? 'bar' : '', barColor: ph === 2 ? '#5B5F68' : '#F3EFE6',
+      showFiller: ph === 1, showStudent: ph !== 0, studentColor: ph === 2 ? '#6E727C' : '#F3EFE6',
+      go0: () => this.setState({ phase: 0 }), go1: () => this.setState({ phase: 1 }), go2: () => this.setState({ phase: 2 }),
+      sb0: btn(0), sb1: btn(1), sb2: btn(2), sf0: fg(0), sf1: fg(1), sf2: fg(2)
+    };
+  }
+}
+</script>
+</body>
+</html>

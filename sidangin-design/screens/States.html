@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Empty, loading, error</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E3D6}
+a{color:inherit}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.tag{font:11px 'Geist Mono',monospace;letter-spacing:.1em;padding:2px 10px;border-radius:999px;align-self:flex-start}
+.tile{border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:16px;min-height:400px;box-sizing:border-box;position:relative;overflow:hidden}
+.dot{width:10px;height:10px;border-radius:999px;background:#F3EFE6;animation:dot 1s ease-in-out infinite}@keyframes dot{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-6px)}}
+.dash{stroke-dasharray:8 8;animation:dash 1.5s linear infinite}@keyframes dash{to{stroke-dashoffset:-32}}
+.shimmer{background:linear-gradient(90deg,#E4DDCF 0%,#F3EFE6 50%,#E4DDCF 100%);background-size:200% 100%;animation:sh 1.4s linear infinite;border-radius:3px}@keyframes sh{to{background-position:-200% 0}}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.btn{font:500 14px Geist,sans-serif;border-radius:4px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;align-self:flex-start;border:none;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #16181D; background: #E9E3D6; min-height: 100vh; padding: 48px; box-sizing: border-box">
+  <h1 class="serif" style="margin: 0; font-size: 48px">Saat kosong, menunggu, dan gagal</h1>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 24px; margin-top: 32px">
+
+    <div class="tile" style="background: #F3EFE6; border: 1px solid #D9D2C3">
+      <span class="tag" style="border: 1px solid #B8B2A5; color: #5B5F68">KOSONG · BERANDA</span>
+      <div style="flex: 1; border: 2px dashed #B8B2A5; border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center">
+        <svg width="140" height="70" viewBox="0 0 140 70" aria-hidden="true"><g fill="none" stroke="#B8B2A5" stroke-width="1.5"><path d="M20 60 v-26 a10 10 0 0 1 20 0 v26M60 60 v-26 a10 10 0 0 1 20 0 v26M100 60 v-26 a10 10 0 0 1 20 0 v26"/></g><rect x="4" y="54" width="132" height="10" rx="2" fill="#D9D2C3"/></svg>
+        <p class="serif" style="margin: 0; font-size: 28px; line-height: 1.15">Kursi penguji masih kosong.</p>
+        <a href="Unggah.dc.html" class="btn" style="background: #C8321E; color: #F3EFE6; align-self: center">Unggah skripsimu untuk mulai</a>
+      </div>
+    </div>
+
+    <div class="tile" style="background: #16181D; color: #F3EFE6">
+      <span class="tag" style="border: 1px solid #3A3D46; color: #C9C5BC">MEMUAT · PENGUJI BERPIKIR</span>
+      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; position: relative">
+        <div style="position: absolute; inset: -28px; background: radial-gradient(circle at 50% 45%, #2E3139 0%, #16181D 60%)" aria-hidden="true"></div>
+        <svg viewBox="0 0 200 230" width="130" height="150" style="position: relative" aria-hidden="true"><path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#8A6A3F"/><path d="M84 160 L100 190 L116 160 Z" fill="#E9E3D6"/><rect x="88" y="128" width="24" height="34" rx="8" fill="#93603E"/><ellipse cx="100" cy="100" rx="40" ry="48" fill="#A86F48"/><g fill="#1E1A17"><circle cx="70" cy="70" r="14"/><circle cx="88" cy="56" r="15"/><circle cx="110" cy="54" r="15"/><circle cx="130" cy="66" r="14"/><circle cx="62" cy="88" r="9"/><circle cx="139" cy="86" r="9"/></g><path d="M62 108 C64 140 80 150 100 150 C120 150 136 140 138 108 C134 128 120 136 100 136 C80 136 66 128 62 108Z" fill="#2B2420"/><g class="blink"><ellipse cx="90" cy="96" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="116" cy="96" rx="4" ry="4.5" fill="#16181D"/></g></svg>
+        <div style="position: relative; display: flex; gap: 8px" aria-label="Memuat"><span class="dot"></span><span class="dot" style="animation-delay: 150ms"></span><span class="dot" style="animation-delay: 300ms"></span></div>
+        <p class="serif" style="position: relative; margin: 0; font-size: 24px">Penguji Substansi sedang menimbang…</p>
+      </div>
+    </div>
+
+    <div class="tile" style="background: #F3EFE6; border: 1px solid #D9D2C3">
+      <span class="tag" style="border: 1px solid #B8B2A5; color: #5B5F68">MEMUAT · RAPOR</span>
+      <div style="display: flex; gap: 24px; align-items: center">
+        <svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="#D9D2C3" stroke-width="8"/><circle class="dash" cx="60" cy="60" r="50" fill="none" stroke="#16181D" stroke-width="8"/></svg>
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 10px"><span class="shimmer" style="height: 12px; width: 90%"></span><span class="shimmer" style="height: 12px; width: 70%"></span><span class="shimmer" style="height: 12px; width: 80%"></span><span class="shimmer" style="height: 12px; width: 55%"></span></div>
+      </div>
+      <p class="serif" style="margin: auto 0 0; font-size: 28px; line-height: 1.15">Penguji sedang menulis rapormu.</p>
+      <p class="mono" style="margin: 0; font-size: 12px; color: #5B5F68">± 20 detik</p>
+    </div>
+
+    <div class="tile" style="background: #16181D; color: #F3EFE6">
+      <span class="tag" style="background: #C8321E; color: #F3EFE6">GAGAL · SUARA TERPUTUS</span>
+      <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#F07A66" stroke-width="1.2" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M3 3l18 18"/></svg>
+        <p class="serif" style="margin: 0; font-size: 32px; line-height: 1.15">Suara terputus. Lanjut dengan mengetik.</p>
+        <label style="display: flex; gap: 8px; border: 1px solid #3A3D46; border-radius: 4px; padding: 6px 6px 6px 14px; align-items: center">
+          <span class="mono" style="font-size: 13px; color: #6E727C">›</span>
+          <input type="text" placeholder="Ketik jawabanmu…" aria-label="Jawaban" style="flex: 1; background: none; border: none; color: #F3EFE6; font: 15px Geist, sans-serif; min-height: 40px; outline: none">
+          <button type="button" class="btn" style="background: #F3EFE6; color: #16181D; padding: 8px 14px; min-height: 40px">Kirim</button>
+        </label>
+      </div>
+    </div>
+
+    <div class="tile" style="background: #F3EFE6; border: 1px solid #D9D2C3">
+      <span class="tag" style="background: #C8321E; color: #F3EFE6">GAGAL · PDF HASIL SCAN</span>
+      <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 16px">
+        <svg width="90" height="100" viewBox="0 0 72 84" aria-hidden="true"><rect x="8" y="4" width="56" height="72" rx="2" fill="#FBF9F4" stroke="#B8B2A5"/><g fill="#D9D2C3"><rect x="16" y="16" width="40" height="22" rx="1"/><rect x="16" y="44" width="30" height="4"/><rect x="16" y="52" width="36" height="4"/></g><path d="M4 80 L68 0" stroke="#C8321E" stroke-width="3"/></svg>
+        <p class="serif" style="margin: 0; font-size: 32px; line-height: 1.15">PDF ini berupa gambar hasil scan.</p>
+        <p style="margin: 0; color: #5B5F68">Ekspor ulang dari Word atau Google Docs, lalu unggah lagi.</p>
+        <a href="Unggah.dc.html" class="btn" style="background: #16181D; color: #F3EFE6">Pilih file lain</a>
+      </div>
+    </div>
+
+    <div class="tile" style="background: #F3EFE6; border: 1px solid #D9D2C3">
+      <span class="tag" style="border: 1px solid #B8B2A5; color: #5B5F68">KOSONG · RIWAYAT (1 SESI)</span>
+      <svg viewBox="0 0 320 140" width="100%" height="140" aria-hidden="true"><line x1="0" y1="120" x2="320" y2="120" stroke="#D9D2C3"/><line class="dash" x1="60" y1="70" x2="300" y2="40" stroke="#B8B2A5" stroke-width="2"/><circle cx="60" cy="70" r="7" fill="#16181D"/><text x="60" y="52" text-anchor="middle" style="font: 500 14px 'Geist Mono', monospace" fill="#16181D">48</text><circle cx="300" cy="40" r="7" fill="none" stroke="#B8B2A5" stroke-width="2"/><text x="300" y="24" text-anchor="end" style="font: italic 15px 'Instrument Serif', serif" fill="#C8321E">sesi berikutnya?</text></svg>
+      <p class="serif" style="margin: auto 0 0; font-size: 28px; line-height: 1.15">Satu titik belum jadi garis.</p>
+      <a href="AturSidang.dc.html" class="btn" style="background: #C8321E; color: #F3EFE6">Sidang lagi</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

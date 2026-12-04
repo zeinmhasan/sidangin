@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Ruang Sidang mode teks</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#16181D}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.bob{animation:bob 3.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(3px)}}
+.read{transform-box:fill-box;transform-origin:center;animation:read 2.4s ease-in-out infinite}@keyframes read{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}
+.in{animation:in 250ms cubic-bezier(.2,0,0,1) both}@keyframes in{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #F3EFE6; background: #16181D; min-height: 100vh; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 26%, #2E3139 0%, #22252C 16%, #16181D 40%)" aria-hidden="true"></div>
+  <header style="position: relative; display: flex; align-items: center; gap: 14px; padding: 20px 40px">
+    <span class="serif" style="font-size: 24px">Sidangin</span>
+    <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; border: 1px solid #C8321E; color: #F07A66; padding: 2px 10px; border-radius: 999px">KILLER</span>
+    <span class="mono" style="font-size: 11px; letter-spacing: 0.1em; border: 1px solid #3A3D46; color: #C9C5BC; padding: 2px 10px; border-radius: 999px; display: inline-flex; gap: 6px; align-items: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M7 14h10"/></svg>MODE TEKS</span>
+    <span style="flex: 1"></span>
+    <span class="mono" style="font-size: 30px; font-weight: 500">14:02</span>
+  </header>
+
+  <section style="position: relative; max-width: 900px; width: 100%; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end">
+      <div style="display: flex; justify-content: center; opacity: 0.4"><svg class="bob" viewBox="0 0 200 230" width="150" height="173" aria-hidden="true"><path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#2E3A4F"/><path d="M82 162 L100 198 L118 162 Z" fill="#F3EFE6"/><rect x="88" y="130" width="24" height="34" rx="8" fill="#A86F48"/><ellipse cx="100" cy="98" rx="42" ry="50" fill="#C68B5E"/><path d="M58 94 C56 62 74 46 100 46 C126 46 144 62 142 94 C140 78 132 70 122 70 C112 64 88 64 78 70 C68 70 60 78 58 94 Z" fill="#C9CCD1"/><g class="blink"><ellipse cx="86" cy="98" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="114" cy="98" rx="4" ry="4.5" fill="#16181D"/></g><g fill="none" stroke="#16181D" stroke-width="2"><rect x="72" y="88" width="27" height="20" rx="6"/><rect x="101" y="88" width="27" height="20" rx="6"/></g><path d="M84 124 q16 -9 32 0 q-16 5 -32 0Z" fill="#9A9EA8"/></svg></div>
+      <div style="display: flex; justify-content: center"><svg viewBox="0 0 200 230" width="170" height="196" role="img" aria-label="Penguji Metodologi membaca jawabanmu"><path d="M18 230 C22 180 60 164 100 164 C140 164 178 180 182 230 Z" fill="#1F2B26"/><path d="M42 122 C36 60 64 34 100 34 C136 34 164 60 158 122 C160 166 140 186 100 190 C60 186 40 166 42 122Z" fill="#7A4A3A"/><ellipse cx="100" cy="104" rx="34" ry="42" fill="#D9A27A"/><path d="M64 94 C66 66 82 56 100 56 C118 56 134 66 136 94 C128 76 116 70 100 70 C84 70 72 76 64 94Z" fill="#5E3A2E"/><path d="M78 92 l18 -4 M104 88 l18 4" stroke="#3A2A22" stroke-width="3.5" stroke-linecap="round"/><g class="read"><ellipse cx="88" cy="105" rx="3.6" ry="3" fill="#16181D"/><ellipse cx="112" cy="105" rx="3.6" ry="3" fill="#16181D"/></g><g fill="none" stroke="#16181D" stroke-width="1.8"><rect x="76" y="95" width="24" height="15" rx="2"/><rect x="100" y="95" width="24" height="15" rx="2"/></g><path d="M92 128 h16" stroke="#9A3A2E" stroke-width="3" stroke-linecap="round"/></svg></div>
+      <div style="display: flex; justify-content: center; opacity: 0.4"><svg class="bob" viewBox="0 0 200 230" width="150" height="173" aria-hidden="true" style="animation-delay: -1.8s"><path d="M18 230 C22 178 60 160 100 160 C140 160 178 178 182 230 Z" fill="#8A6A3F"/><path d="M84 160 L100 190 L116 160 Z" fill="#E9E3D6"/><rect x="88" y="128" width="24" height="34" rx="8" fill="#93603E"/><ellipse cx="100" cy="100" rx="40" ry="48" fill="#A86F48"/><g fill="#1E1A17"><circle cx="70" cy="70" r="14"/><circle cx="88" cy="56" r="15"/><circle cx="110" cy="54" r="15"/><circle cx="130" cy="66" r="14"/><circle cx="62" cy="88" r="9"/><circle cx="139" cy="86" r="9"/></g><path d="M62 108 C64 140 80 150 100 150 C120 150 136 140 138 108 C134 128 120 136 100 136 C80 136 66 128 62 108Z" fill="#2B2420"/><g class="blink"><ellipse cx="87" cy="100" rx="4" ry="4.5" fill="#16181D"/><ellipse cx="113" cy="100" rx="4" ry="4.5" fill="#16181D"/></g></svg></div>
+    </div>
+    <div style="height: 44px; background: #262931; border-top: 2px solid #3A3D46; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; justify-items: center">
+      <span class="serif" style="font-size: 17px; color: #9A9EA8">Ketua Sidang</span><span class="serif" style="font-size: 17px; background: #F3EFE6; color: #16181D; padding: 2px 14px; border-radius: 2px">Penguji Metodologi</span><span class="serif" style="font-size: 17px; color: #9A9EA8">Penguji Substansi</span>
+    </div>
+  </section>
+
+  <main style="position: relative; flex: 1; max-width: 760px; width: 100%; margin: 0 auto; padding: 28px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+    <div style="text-align: center">
+      <p class="mono" style="margin: 0; font-size: 12px; color: #F07A66; letter-spacing: 0.08em">PENGUJI METODOLOGI · 13:40</p>
+      <p class="serif" style="margin: 6px 0 0; font-size: 32px; line-height: 1.25">Kenapa memilih accidental sampling, bukan random?</p>
+    </div>
+    <sc-if value="{{ warn }}" hint-placeholder-val="{{ false }}">
+      <p class="in mono" style="margin: 0; text-align: center; font-size: 12px; letter-spacing: 0.08em; color: #F07A66">JAWABANMU MULAI MELEBAR · PENGUJI AKAN MEMOTONG</p>
+    </sc-if>
+  </main>
+
+  <footer style="position: relative; max-width: 760px; width: 100%; margin: 0 auto; padding: 0 24px 32px; box-sizing: border-box">
+    <div style="border: 1px solid {{ boxLine }}; border-radius: 6px; background: #1E2026; transition: border-color 200ms">
+      <label for="jawab" class="mono" style="display: block; padding: 12px 16px 0; font-size: 11px; letter-spacing: 0.1em; color: #9A9EA8">JAWABANMU</label>
+      <textarea id="jawab" value="{{ draft }}" onInput="{{ onType }}" style="width: 100%; box-sizing: border-box; background: none; border: none; color: #F3EFE6; font: 17px/1.6 Geist, sans-serif; padding: 8px 16px; min-height: 96px; resize: none; outline: none"></textarea>
+      <div style="display: flex; align-items: center; gap: 14px; padding: 10px 12px 12px 16px; border-top: 1px solid #2A2D35">
+        <span style="flex: 1; height: 4px; background: #2A2D35; border-radius: 2px; overflow: hidden"><span style="display: block; height: 100%; width: {{ meterW }}; background: {{ meterC }}; transition: width 150ms, background 200ms"></span></span>
+        <span class="mono" style="font-size: 12px; color: {{ meterC }}; min-width: 84px; text-align: right">{{ words }} / 120 kata</span>
+        <button type="button" aria-label="Kirim jawaban" style="min-width: 44px; height: 44px; border-radius: 999px; border: none; background: #F3EFE6; color: #16181D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <p style="margin: 10px 0 0; font-size: 13px; color: #6E727C; text-align: center">Enter untuk kirim · Shift+Enter untuk baris baru · Penguji menyela kalau lebih dari 120 kata</p>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { text: 'Karena waktu pengambilan data terbatas dan daftar seluruh pelanggan tidak tersedia, jadi saya memilih pelanggan yang datang ke kedai saat jam penelitian. Saya sadar ini membatasi generalisasi, dan sudah saya tulis di keterbatasan penelitian halaman 80, tapi selain itu juga' }; }
+  renderVals() {
+    const n = this.state.text.trim() ? this.state.text.trim().split(/\s+/).length : 0;
+    const r = Math.min(1, n / 120), warn = r > 0.75;
+    return {
+      draft: this.state.text, words: n, warn,
+      meterW: (r * 100) + '%', meterC: warn ? '#F07A66' : r > 0.5 ? '#C9A227' : '#9A9EA8', boxLine: warn ? '#C8321E' : '#3A3D46',
+      onType: (e) => this.setState({ text: e.target.value })
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Atur Sidang</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EFE6}
+a{color:#16181D}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.lbl{font:12px 'Geist Mono',monospace;letter-spacing:.1em;color:#5B5F68;margin:0 0 10px}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.face path{transition:d 250ms cubic-bezier(.2,0,0,1)}
+.opt{font:500 15px Geist,sans-serif;min-height:52px;border-radius:4px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:background 200ms,color 200ms}
+.btn{font:500 16px Geist,sans-serif;border-radius:4px;padding:14px 26px;min-height:52px;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.field textarea{font:15px Geist,sans-serif;padding:10px 12px;border:1px solid #D9D2C3;border-radius:4px;background:#FBF9F4;width:100%;box-sizing:border-box;resize:vertical;min-height:64px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #16181D; background: #F3EFE6; min-height: 100vh">
+  <header style="border-bottom: 1px solid #D9D2C3; padding: 0 40px; height: 64px; display: flex; align-items: center; gap: 32px">
+    <span class="serif" style="font-size: 28px">Sidangin</span><span style="flex: 1"></span>
+    <a href="Beranda.dc.html" style="font-size: 14px; color: #5B5F68">Batal</a>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 40px 40px 64px; display: flex; flex-wrap: wrap; gap: 56px; box-sizing: border-box">
+    <section style="flex: 0 1 380px; position: relative; background: #16181D; color: #F3EFE6; border-radius: 6px; overflow: hidden; padding: 28px; display: flex; flex-direction: column; align-items: center; text-align: center; align-self: flex-start">
+      <div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 40%, #2E3139 0%, #16181D 60%)" aria-hidden="true"></div>
+      <p class="mono" style="position: relative; margin: 0; font-size: 11px; letter-spacing: 0.12em; color: {{ lv.tone }}">TINGKAT {{ lv.up }}</p>
+      <svg class="face" viewBox="0 0 200 230" width="230" height="264" style="position: relative; margin-top: 8px" role="img" aria-label="Ekspresi penguji untuk tingkat ini">
+        <path d="M18 230 C22 180 60 164 100 164 C140 164 178 180 182 230 Z" fill="#1F2B26"/>
+        <path d="M42 122 C36 60 64 34 100 34 C136 34 164 60 158 122 C160 166 140 186 100 190 C60 186 40 166 42 122Z" fill="#7A4A3A"/>
+        <ellipse cx="100" cy="104" rx="34" ry="42" fill="#D9A27A"/>
+        <path d="M64 94 C66 66 82 56 100 56 C118 56 134 66 136 94 C128 76 116 70 100 70 C84 70 72 76 64 94Z" fill="#5E3A2E"/>
+        <path d="{{ lv.brow }}" stroke="#3A2A22" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <g class="blink"><ellipse cx="88" cy="102" rx="3.6" ry="4" fill="#16181D"/><ellipse cx="112" cy="102" rx="3.6" ry="4" fill="#16181D"/></g>
+        <g fill="none" stroke="#16181D" stroke-width="1.8"><rect x="76" y="95" width="24" height="15" rx="2"/><rect x="100" y="95" width="24" height="15" rx="2"/></g>
+        <path d="{{ lv.mouth }}" stroke="#9A3A2E" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+      <div style="position: relative; width: calc(100% + 56px); height: 14px; background: #262931; border-top: 2px solid #3A3D46"></div>
+      <p class="serif" style="position: relative; margin: 20px 0 0; font-size: 26px; line-height: 1.25">“{{ lv.say }}”</p>
+      <div style="position: relative; width: 100%; margin-top: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 13px; text-align: left">
+        <div><div style="display: flex; justify-content: space-between; color: #9A9EA8"><span>Dipotong setelah</span><span class="mono" style="color: #F3EFE6">{{ lv.cut }} dtk</span></div><span style="display: block; height: 6px; background: #2A2D35; border-radius: 3px; margin-top: 4px"><span style="display: block; height: 100%; width: {{ lv.cutW }}; background: #F3EFE6; border-radius: 3px; transition: width 250ms cubic-bezier(.2,0,0,1)"></span></span></div>
+        <div><div style="display: flex; justify-content: space-between; color: #9A9EA8"><span>Pertanyaan lanjutan</span><span class="mono" style="color: #F3EFE6">maks {{ lv.chase }}</span></div><span style="display: block; height: 6px; background: #2A2D35; border-radius: 3px; margin-top: 4px"><span style="display: block; height: 100%; width: {{ lv.chaseW }}; background: #C8321E; border-radius: 3px; transition: width 250ms cubic-bezier(.2,0,0,1)"></span></span></div>
+      </div>
+    </section>
+
+    <section style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+      <h1 class="serif" style="margin: 0; font-size: 56px; line-height: 1">Atur sidangmu.</h1>
+      <div>
+        <p class="lbl">TINGKAT PENGUJI</p>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+          <sc-for list="{{ levels }}" as="l" hint-placeholder-count="3">
+            <button type="button" class="opt" onClick="{{ l.pick }}" style="background: {{ l.bg }}; color: {{ l.fg }}; border: 1px solid {{ l.line }}">{{ l.label }}</button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
+        <div>
+          <p class="lbl">MODE JAWAB</p>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+            <button type="button" class="opt" onClick="{{ voice }}" style="background: {{ mV.bg }}; color: {{ mV.fg }}; border: 1px solid #16181D"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Suara</button>
+            <button type="button" class="opt" onClick="{{ text }}" style="background: {{ mT.bg }}; color: {{ mT.fg }}; border: 1px solid #16181D"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>Teks</button>
+          </div>
+        </div>
+        <div>
+          <p class="lbl">DURASI</p>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+            <sc-for list="{{ durs }}" as="d" hint-placeholder-count="3">
+              <button type="button" class="opt" onClick="{{ d.pick }}" style="background: {{ d.bg }}; color: {{ d.fg }}; border: 1px solid #16181D">
+                <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="{{ d.pie }}" fill="currentColor"/></svg>{{ d.label }}
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+      <div>
+        <label for="tension" class="lbl" style="display: block">SEBERAPA TEGANG KAMU SEKARANG?</label>
+        <div style="display: flex; align-items: center; gap: 16px">
+          <input id="tension" type="range" min="1" max="10" value="{{ tension }}" onInput="{{ setTension }}" style="flex: 1; accent-color: #C8321E; min-height: 44px">
+          <span class="serif" style="font-size: 56px; line-height: 1; width: 56px; text-align: right; color: {{ tColor }}">{{ tension }}</span>
+        </div>
+      </div>
+      <details style="border-top: 1px solid #D9D2C3; border-bottom: 1px solid #D9D2C3; padding: 16px 0">
+        <summary style="cursor: pointer; display: flex; gap: 10px; align-items: center; font-weight: 500">Kenali pengujimu <span class="mono" style="font-size: 11px; letter-spacing: 0.08em; border: 1px solid #B8B2A5; color: #5B5F68; padding: 1px 8px; border-radius: 999px">OPSIONAL</span></summary>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px">
+          <label class="field" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px"><span class="serif" style="font-size: 20px">Ketua</span><textarea placeholder="Bidang & kebiasaan, misal: suka tanya kontribusi"></textarea></label>
+          <label class="field" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px"><span class="serif" style="font-size: 20px">Metodologi</span><textarea>Statistik. Selalu tanya rumus sampel.</textarea></label>
+          <label class="field" style="display: flex; flex-direction: column; gap: 6px; font-size: 13px"><span class="serif" style="font-size: 20px">Substansi</span><textarea placeholder="Bidang & kebiasaan"></textarea></label>
+        </div>
+      </details>
+      <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap">
+        <span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: #2F6B4F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Mikrofon aktif</span>
+        <span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: #2F6B4F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>24 pertanyaan siap</span>
+        <span style="flex: 1"></span>
+        <a href="RuangSidang.dc.html" class="btn" style="background: #C8321E; color: #F3EFE6">Masuk ruang sidang
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { lv: 2, mode: 'v', dur: 20, tension: 8 }; }
+  renderVals() {
+    const L = [
+      { label: 'Bersahabat', up: 'BERSAHABAT', tone: '#8FC4A8', brow: 'M78 88 q9 -5 18 -2 M104 86 q9 -3 18 2', mouth: 'M90 125 q10 8 20 0', say: 'Pelan-pelan saja, saudara. Coba mulai dari tujuan.', cut: 150, chase: 1 },
+      { label: 'Standar', up: 'STANDAR', tone: '#C9C5BC', brow: 'M78 90 l18 -2 M104 88 l18 2', mouth: 'M91 128 h18', say: 'Silakan jelaskan dasar pemilihan sampel.', cut: 90, chase: 2 },
+      { label: 'Killer', up: 'KILLER', tone: '#F07A66', brow: 'M78 86 l18 7 M104 93 l18 -7', mouth: 'M90 131 q10 -7 20 0', say: 'Itu bukan jawaban. Rumusnya apa?', cut: 60, chase: 3 }
+    ];
+    const s = this.state, cur = L[s.lv];
+    const sel = (on) => ({ bg: on ? '#16181D' : 'transparent', fg: on ? '#F3EFE6' : '#16181D' });
+    const pie = (m) => { const a = (m / 30) * 2 * Math.PI - Math.PI / 2; const x = 10 + 8 * Math.cos(a), y = 10 + 8 * Math.sin(a); return 'M10 10 L10 2 A8 8 0 ' + (m > 15 ? 1 : 0) + ' 1 ' + x.toFixed(2) + ' ' + y.toFixed(2) + ' Z'; };
+    return {
+      lv: { ...cur, cutW: (100 - (cur.cut - 30) / 1.5) + '%', chaseW: (cur.chase / 3 * 100) + '%' },
+      levels: L.map((l, i) => ({ label: l.label, ...sel(s.lv === i), line: i === 2 && s.lv === 2 ? '#C8321E' : '#16181D', bg: s.lv === i ? (i === 2 ? '#C8321E' : '#16181D') : 'transparent', pick: () => this.setState({ lv: i }) })),
+      mV: sel(s.mode === 'v'), mT: sel(s.mode === 't'), voice: () => this.setState({ mode: 'v' }), text: () => this.setState({ mode: 't' }),
+      durs: [10, 20, 30].map((m) => ({ label: m + ' mnt', pie: m === 30 ? 'M10 2 A8 8 0 1 1 9.99 2 Z' : pie(m), ...sel(s.dur === m), pick: () => this.setState({ dur: m }) })),
+      tension: s.tension, tColor: s.tension >= 7 ? '#C8321E' : '#16181D', setTension: (e) => this.setState({ tension: Number(e.target.value) })
+    };
+  }
+}
+</script>
+</body>
+</html>

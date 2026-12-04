@@ -1,0 +1,1 @@
+Baca "PRD — Simulator Sidang Skripsi AI.md" dan sidangin-design/DESIGN.md. Mockup di sidangin-design/screens/ adalah acuan visual wajib. Tiru layout, warna, tipografi, dan animasinya dengan Next.js + Tailwind + Motion, jangan menyalin kodenya mentah. Jika DESIGN.md berbeda dengan PRD, ikuti DESIGN.md. Kerjakan fase demi fase sesuai PRD.

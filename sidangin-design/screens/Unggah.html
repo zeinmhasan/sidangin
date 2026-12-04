@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Unggah skripsi</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EFE6}
+a{color:#16181D}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}.mono{font-family:'Geist Mono',monospace}
+.scan{animation:scan 1.6s cubic-bezier(.4,0,.6,1) infinite alternate}@keyframes scan{from{top:8%}to{top:88%}}
+.spin{animation:spin 900ms linear infinite;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.isl{transition:opacity 500ms cubic-bezier(.2,0,0,1),transform 500ms cubic-bezier(.2,0,0,1);transform-box:fill-box;transform-origin:center}
+.flow{stroke-dasharray:2 10;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}
+.drop{animation:drop 500ms cubic-bezier(.2,0,0,1) both}@keyframes drop{from{opacity:0;transform:translateY(-20px)}}
+.btn{font:500 15px Geist,sans-serif;border-radius:4px;padding:12px 22px;min-height:48px;cursor:pointer;display:inline-flex;align-items:center;gap:10px;text-decoration:none;border:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="font-family: Geist, sans-serif; color: #16181D; background: #F3EFE6; min-height: 100vh; display: flex; flex-direction: column">
+  <header style="border-bottom: 1px solid #D9D2C3; padding: 0 40px; height: 64px; display: flex; align-items: center; gap: 32px">
+    <span class="serif" style="font-size: 28px">Sidangin</span>
+    <span style="flex: 1"></span>
+    <a href="Beranda.dc.html" style="font-size: 14px; color: #5B5F68">Batal</a>
+  </header>
+
+  <main style="flex: 1; display: flex; flex-wrap: wrap; gap: 48px; padding: 48px; max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box; align-items: center">
+    <section style="flex: 1 1 520px; min-width: 0">
+      <h1 class="serif" style="margin: 0; font-size: 52px; line-height: 1">{{ headline }}</h1>
+      <div style="position: relative; margin-top: 28px; aspect-ratio: 1440 / 820; border: 1px solid #D9D2C3; border-radius: 6px; background: #EDE7DA; overflow: hidden">
+        <svg viewBox="0 0 1440 820" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+          <defs><pattern id="g" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#DDD5C5"/></pattern></defs>
+          <rect width="1440" height="820" fill="url(#g)"/>
+          <path class="isl" style="opacity: {{ o.a }}" d="M100 250 C120 180 250 170 290 230 C330 290 300 380 220 400 C140 420 80 330 100 250Z" fill="#F7F3EA" stroke="#B8B2A5" stroke-width="3"/>
+          <path class="isl" style="opacity: {{ o.b }}" d="M330 470 C350 390 480 380 560 410 C650 445 640 560 590 620 C530 680 400 670 350 610 C310 565 315 520 330 470Z" fill="#F7F3EA" stroke="#B8B2A5" stroke-width="3"/>
+          <path class="isl" style="opacity: {{ o.c }}" d="M640 250 C650 170 760 140 840 170 C910 200 900 300 870 350 C830 410 700 400 660 350 C640 320 635 290 640 250Z" fill="#F7F3EA" stroke="#B8B2A5" stroke-width="3"/>
+          <path class="isl" style="opacity: {{ o.d }}" d="M900 520 C910 450 1010 430 1090 460 C1160 490 1150 580 1110 620 C1060 660 950 650 915 600 C895 570 895 545 900 520Z" fill="#F7F3EA" stroke="#B8B2A5" stroke-width="3"/>
+          <path class="isl" style="opacity: {{ o.e }}" d="M1150 250 C1160 180 1260 150 1330 190 C1390 225 1380 310 1330 345 C1280 380 1180 360 1160 310 C1150 290 1148 270 1150 250Z" fill="#F7F3EA" stroke="#B8B2A5" stroke-width="3"/>
+          <path class="flow" style="opacity: {{ o.route }}; transition: opacity 400ms" d="M195 300 C300 420 360 520 480 525 C600 530 640 290 765 280 C890 270 900 545 1025 545 C1150 545 1150 270 1265 265" fill="none" stroke="#16181D" stroke-width="4"/>
+        </svg>
+        <sc-if value="{{ done }}" hint-placeholder-val="{{ false }}">
+          <span class="drop" style="position: absolute; left: 51.4%; top: 30.7%; width: 26px; height: 26px; margin: -26px 0 0 -13px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #C8321E"></span>
+          <span class="drop" style="position: absolute; left: 50.3%; top: 14.4%; width: 26px; height: 26px; margin: -26px 0 0 -13px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #C8321E; animation-delay: 120ms"></span>
+          <span class="drop" style="position: absolute; left: 57.6%; top: 40.2%; width: 26px; height: 26px; margin: -26px 0 0 -13px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #B8860B; animation-delay: 240ms"></span>
+          <span class="drop" style="position: absolute; left: 32.6%; top: 68.3%; width: 26px; height: 26px; margin: -26px 0 0 -13px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #B8860B; animation-delay: 360ms"></span>
+          <span class="drop" style="position: absolute; left: 14.2%; top: 40.2%; width: 26px; height: 26px; margin: -26px 0 0 -13px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #8A8D94; animation-delay: 480ms"></span>
+        </sc-if>
+      </div>
+    </section>
+
+    <section style="flex: 0 1 420px; display: flex; flex-direction: column; gap: 24px">
+      <div style="display: flex; gap: 16px; align-items: center; padding: 16px; border: 1px solid #D9D2C3; border-radius: 6px; background: #FBF9F4">
+        <div style="position: relative; width: 52px; height: 64px; border: 1px solid #B8B2A5; border-radius: 3px; background: #F3EFE6; overflow: hidden; flex: 0 0 auto" aria-hidden="true">
+          <span class="mono" style="position: absolute; bottom: 4px; left: 0; right: 0; text-align: center; font-size: 10px; color: #C8321E">PDF</span>
+          <sc-if value="{{ running }}" hint-placeholder-val="{{ true }}"><span class="scan" style="position: absolute; left: 0; right: 0; height: 2px; background: #C8321E"></span></sc-if>
+        </div>
+        <div style="flex: 1; min-width: 0">
+          <p style="margin: 0; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">skripsi_dinda_final_v3.pdf</p>
+          <p class="mono" style="margin: 2px 0 0; font-size: 12px; color: #5B5F68">2,4 MB · 96 halaman</p>
+        </div>
+      </div>
+
+      <ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column">
+        <sc-for list="{{ stages }}" as="s" hint-placeholder-count="5">
+          <li style="display: flex; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid #D9D2C3; opacity: {{ s.op }}; transition: opacity 250ms">
+            <span style="width: 28px; height: 28px; border-radius: 999px; display: flex; align-items: center; justify-content: center; background: {{ s.bg }}; border: 1.5px solid {{ s.line }}; flex: 0 0 auto">
+              <sc-if value="{{ s.isDone }}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F3EFE6" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></sc-if>
+              <sc-if value="{{ s.isRun }}" hint-placeholder-val="{{ false }}"><svg class="spin" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="2.5" aria-hidden="true"><path d="M12 3a9 9 0 1 1-9 9"/></svg></sc-if>
+            </span>
+            <span style="flex: 1">{{ s.label }}</span>
+            <span class="mono" style="font-size: 11px; letter-spacing: 0.08em; color: {{ s.stColor }}">{{ s.st }}</span>
+          </li>
+        </sc-for>
+      </ol>
+
+      <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap">
+        <a href="Main.dc.html" class="btn" style="background: {{ ctaBg }}; color: #F3EFE6; pointer-events: {{ ctaPe }}">Buka Peta Rawan</a>
+        <button type="button" class="btn" onClick="{{ replay }}" style="background: transparent; color: #5B5F68">Ulangi</button>
+      </div>
+      <p style="margin: 0; font-size: 13px; color: #5B5F68">PDF hasil scan belum didukung. Maksimal 25 MB, 300 halaman.</p>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { k: 0 }; }
+  componentDidMount() { this.t = setInterval(() => { if (this.state.k < 5) this.setState({ k: this.state.k + 1 }); }, 1300); }
+  componentWillUnmount() { clearInterval(this.t); }
+  renderVals() {
+    const k = this.state.k;
+    const L = ['Membaca teks per halaman', 'Mencocokkan nomor halaman', 'Memotong per bab', 'Mencari celah antar bab', 'Memverifikasi setiap kutipan'];
+    const stages = L.map((label, i) => {
+      const d = i < k, r = i === k;
+      return { label, isDone: d, isRun: r, op: d || r ? 1 : 0.45, bg: d ? '#16181D' : 'transparent', line: d || r ? '#16181D' : '#B8B2A5',
+        st: d ? 'SELESAI' : r ? 'BERJALAN' : 'MENUNGGU', stColor: d ? '#2F6B4F' : r ? '#16181D' : '#5B5F68' };
+    });
+    const on = (i) => (k > i ? 1 : 0.12);
+    const done = k >= 5;
+    return {
+      stages, done, running: !done,
+      o: { a: on(0), b: on(1), c: on(2), d: on(2), e: on(2), route: k > 3 ? 1 : 0 },
+      headline: done ? '5 titik rawan ditemukan.' : 'Memetakan skripsimu…',
+      ctaBg: done ? '#C8321E' : '#B8B2A5', ctaPe: done ? 'auto' : 'none',
+      replay: () => this.setState({ k: 0 })
+    };
+  }
+}
+</script>
+</body>
+</html>
